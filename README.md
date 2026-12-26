@@ -126,10 +126,10 @@ We used this extension to audit **100% of Data Brokers registered in the 2026 Ca
 
 | Tier | Domains | Share | Definition & Recommended AI Agent Behavior |
 | :--- | :---: | :---: | :--- |
-| **L1a: Explicitly Bans AI Agents / Auto-DSAR** | **8** | 6.1% | Explicitly prohibits automated/bulk DSAR form submissions, or explicitly bans AI agents, LLMs, or software acting in place of a live user. **Agent must stay Read-Only Guidance or use sanctioned email / GPC channels only.** |
+| **L1a: Explicitly Bans AI Agents / Auto-DSAR** | **6** | 4.6% | Explicitly prohibits automated/bulk DSAR form submissions, or explicitly bans AI agents, LLMs, or software acting in place of a live user. **Agent must stay Read-Only Guidance or use sanctioned email / GPC channels only.** |
 | **L1b: General Anti-Scraping ToS** | **20** | 15.3% | Terms of Service contain a broad anti-scraping / bot prohibition without specifically naming consumer AI assistants or DSAR forms. **Recommend Read-Only Guidance or conservative user-triggered assist.** |
 | **L2: Human Handoff Required (CAPTCHA / Bot Gate)** | **49** | 37.4% | No blanket policy ban, but DSAR workflow or site access is gated by inline CAPTCHA (`reCAPTCHA` / Cloudflare `Turnstile`) or Cloudflare interstitial verification. **Requires Human-in-the-Loop handoff.** |
-| **L3: Conditional / Verification Required (No CAPTCHA)** | **37** | 28.2% | No CAPTCHA detected, but imposes conditional ToS / `robots.txt` DSAR blocks or requires signed written permission, power of attorney, or direct consumer identity verification. |
+| **L3: Conditional / Verification Required (No CAPTCHA)** | **39** | 29.8% | No CAPTCHA detected, but imposes conditional ToS / `robots.txt` DSAR blocks or requires signed written permission, power of attorney, or direct consumer identity verification. |
 | **L4: Low-Friction / Automation-Friendly** | **11** | 8.4% | No stated automation prohibition, no CAPTCHA or bot gate, and no signed-authorization paperwork detected. |
 | **N/A: Unreachable Subdomain** | **6** | 4.6% | Secondary `Precisely` subdomains listed in the registry CSV that failed to load during both automated capture and manual browser verification. |
 

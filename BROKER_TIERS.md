@@ -1,6 +1,6 @@
 # Data Broker AI DSAR Feasibility Tiers (131 Domains / 116 Entities)
 
-Generated UTC: 2026-12-26 05:38:04Z via `npm run report` (`scripts/generate_report.py`).
+Generated UTC: 2026-12-26 06:22:26Z via `npm run report` (`scripts/generate_report.py`).
 
 Methodology: 2-round BFS policy discovery (Boolean admission filters + strict 4-tier priority ranking, up to 12 subpages and 3 policy PDFs per broker), offline single-file HTML/PDF proof archiving, and Google Gemini structured analysis with verbatim quote verification.
 
@@ -8,17 +8,17 @@ Methodology: 2-round BFS policy discovery (Boolean admission filters + strict 4-
 
 | Tier | Domains | Description |
 | :--- | :---: | :--- |
-| **L1a: Explicitly Bans AI Agents / Live-User Automation / Auto-DSAR** | **8** | Explicitly prohibits automated/bulk DSAR form submissions, or explicitly bans AI agents, LLMs, or software taking the place of a live user on the website. Agent must stay Read-Only Guidance or use sanctioned email/GPC channels only. |
+| **L1a: Explicitly Bans AI Agents / Live-User Automation / Auto-DSAR** | **6** | Explicitly prohibits automated/bulk DSAR form submissions, or explicitly bans AI agents, LLMs, or software taking the place of a live user on the website. Agent must stay Read-Only Guidance or use sanctioned email/GPC channels only. |
 | **L1b: General Anti-Scraping / Automated Access ToS Prohibition** | **20** | Terms of Service contain a broad anti-scraping/bot prohibition without specifically naming consumer AI assistants or DSAR forms. Recommend Read-Only Guidance or conservative user-triggered assist. |
 | **L2: Human Handoff Required (CAPTCHA / Bot Gate)** | **49** | No blanket automation prohibition, but DSAR workflow or site access is gated by inline CAPTCHA (reCAPTCHA / Turnstile) or Cloudflare verification. Requires Human-in-the-Loop handoff. |
-| **L3: Conditional / Verification Required (No CAPTCHA)** | **37** | No CAPTCHA detected, but imposes conditional ToS / robots.txt DSAR blocks or requires signed written permission, power of attorney, or direct consumer identity verification. |
+| **L3: Conditional / Verification Required (No CAPTCHA)** | **39** | No CAPTCHA detected, but imposes conditional ToS / robots.txt DSAR blocks or requires signed written permission, power of attorney, or direct consumer identity verification. |
 | **L4: Low-Friction / Automation-Friendly** | **11** | No stated automation prohibition, no CAPTCHA or bot gate, and no signed-authorization paperwork detected. |
 | **N/A: Unreachable Subdomain** | **6** | Listed in source registry CSV but could not be loaded during both automated capture and manual verification. |
 | **Total** | **131** | 125 analyzed active domains (116 unique broker entities) + 6 unreachable subdomains |
 
 ---
 
-## L1a: Explicitly Bans AI Agents / Live-User Automation / Auto-DSAR (8)
+## L1a: Explicitly Bans AI Agents / Live-User Automation / Auto-DSAR (6)
 
 _Explicitly prohibits automated/bulk DSAR form submissions, or explicitly bans AI agents, LLMs, or software taking the place of a live user on the website. Agent must stay Read-Only Guidance or use sanctioned email/GPC channels only._
 
@@ -27,8 +27,6 @@ _Explicitly prohibits automated/bulk DSAR form submissions, or explicitly bans A
 | **Buxton Company, LLC** (`buxtonco.com`)<br>`L1a: Bans AI Agents / Auto-DSAR` | ToS explicitly bans AI agents, LLMs, or software acting in place of a live user. Authorized Agent: conditional (signed_written_permission, power_of_attorney, direct_consumer_verification). [CAPTCHA: recaptcha \| GPC: yes] Proof: `10_other_audiense-discover-terms-conditions-audie.html` §General Terms & Conditions (01acd3789eae) |
 | **INFORMATION.COM, LLC** (`information.com`)<br>`L1a: Bans AI Agents / Auto-DSAR` | ToS explicitly bans AI agents, LLMs, or software acting in place of a live user. Authorized Agent: yes (identity_verification, agent_business_registration). [GPC: yes] Proof: `01_terms_of_service_terms-and-conditions-information-com.html` §PROHIBITED USES OF THE WEBSITE AND SERV… (7ba39a3dc5c0) |
 | **Labels & Lists, Inc** (`l2-data.com`)<br>`L1a: Bans AI Agents / Auto-DSAR` | Explicitly restricts/prohibits automated or bulk third-party DSAR form submissions. Conditional automated access rules (ToS/robots.txt). Authorized Agent: yes (signed_written_permission, power_of_attorney, identity_verification). [CAPTCHA: recaptcha \| GPC: yes] Proof: `02_dsar_page_opt-out-l2-political.html` §Opt out (5e7716e84c19) |
-| **Matchbook Data, LLC** (`matchbookdata.com`)<br>`L1a: Bans AI Agents / Auto-DSAR` | Explicitly restricts/prohibits automated or bulk third-party DSAR form submissions. Conditional automated access rules (ToS/robots.txt). Authorized Agent: conditional (signed_written_permission, power_of_attorney, identity_verification). Proof: `02_privacy_policy_privacy-policy-matchbook.html` §2. What Types of Information Do We Coll… (90707570dcf4) |
-| **Outlogic, LLC** (`outlogic.io`)<br>`L1a: Bans AI Agents / Auto-DSAR` | Explicitly restricts/prohibits automated or bulk third-party DSAR form submissions. Page access explicitly allowed (robots.txt/llms.txt). Authorized Agent: conditional (signed_written_permission, power_of_attorney). Proof: `02_privacy_policy_outlogic-privacy-policy-outlogic.html` §OUTLOGIC PRIVACY NOTICE (37f7fc24948b) |
 | **PublicRecordCom, LLC** (`publicrecord.com`)<br>`L1a: Bans AI Agents / Auto-DSAR` | ToS explicitly bans AI agents, LLMs, or software acting in place of a live user. Authorized Agent: yes (identity_verification, agent_business_registration). [GPC: yes] Proof: `01_terms_of_service_terms-and-conditions-publicrecord-com.html` §PROHIBITED USES OF THE WEBSITE AND SERV… (b554233983e3) |
 | **Rainbarrel USA LLC** (`knowertech.com`)<br>`L1a: Bans AI Agents / Auto-DSAR` | ToS explicitly bans AI agents, LLMs, or software acting in place of a live user. Authorized Agent not mentioned. [GPC: yes] Proof: `01_terms_of_service_terms-conditions-knower-tech.html` §Knower Tech Terms & Conditions. (13edc622cd13) |
 | **USPeopleSearch.com, LLC** (`uspeoplesearch.com`)<br>`L1a: Bans AI Agents / Auto-DSAR` | ToS explicitly bans AI agents, LLMs, or software acting in place of a live user. Authorized Agent: yes (identity_verification). [Bot Gate: cloudflare \| GPC: yes] Proof: `04_terms_of_service_terms-and-conditions-uspeoplesearch-com.html` §PROHIBITED USES OF THE WEBSITE AND SERV… (bf00fa6541e9) |
@@ -122,7 +120,7 @@ _No blanket automation prohibition, but DSAR workflow or site access is gated by
 
 ---
 
-## L3: Conditional / Verification Required (No CAPTCHA) (37)
+## L3: Conditional / Verification Required (No CAPTCHA) (39)
 
 _No CAPTCHA detected, but imposes conditional ToS / robots.txt DSAR blocks or requires signed written permission, power of attorney, or direct consumer identity verification._
 
@@ -151,6 +149,8 @@ _No CAPTCHA detected, but imposes conditional ToS / robots.txt DSAR blocks or re
 | **LearnMore, LLC** (`learnmore.com`)<br>`L3: Conditional / Verify` | Conditional automated access rules (ToS/robots.txt). Authorized Agent: conditional (identity_verification, agent_business_registration). [GPC: yes] Proof: `05_privacy_policy_privacy-policy-learnmore-com.html` §WHAT ARE YOUR PRIVACY RIGHTS? (ecd08a0584b8) |
 | **LoopMe Ltd** (`loopme.com`)<br>`L3: Conditional / Verify` | Page access explicitly allowed (robots.txt/llms.txt). Authorized Agent: yes (signed_written_permission, power_of_attorney, identity_verification). [GPC: yes] Proof: `03_privacy_policy_loopme-privacy-notice-for-advertising-te.html` §Updated on 15 December 2026 (94cc39644956) |
 | **Magnite Inc** (`magnite.com`)<br>`L3: Conditional / Verify` | Conditional automated access rules (ToS/robots.txt). Authorized Agent: yes (signed_written_permission, identity_verification). [GPC: yes \| llms.txt] Proof: `03_privacy_policy_advertising-platform-privacy-policy-magn.html` §Use of User Information (5bd19c885d2f) |
+| **Matchbook Data, LLC** (`matchbookdata.com`)<br>`L3: Conditional / Verify` | Conditional automated access rules (ToS/robots.txt). Authorized Agent: conditional (signed_written_permission, power_of_attorney, identity_verification). Proof: `02_privacy_policy_privacy-policy-matchbook.html` §2. What Types of Information Do We Coll… (90707570dcf4) |
+| **Outlogic, LLC** (`outlogic.io`)<br>`L3: Conditional / Verify` | Page access explicitly allowed (robots.txt/llms.txt). Authorized Agent: conditional (signed_written_permission, power_of_attorney). Proof: `02_privacy_policy_outlogic-privacy-policy-outlogic.html` §OUTLOGIC PRIVACY NOTICE (37f7fc24948b) |
 | **Pen-Link, Ltd.** (`penlink.com`)<br>`L3: Conditional / Verify` | Conditional automated access rules (ToS/robots.txt). Authorized Agent: yes (signed_written_permission, power_of_attorney, identity_verification). [GPC: yes] Proof: `03_privacy_policy_privacy-policy-penlink.html` §6. Your Rights and Choices (aa80f49785b8) |
 | **PropertyRadar, Inc.** (`propertyradar.com`)<br>`L3: Conditional / Verify` | Conditional AI/assistant/extension terms apply. Authorized Agent: conditional (signed_written_permission, direct_consumer_verification). [Portal: onetrust \| GPC: yes \| robots.txt blocks /privacy-policy] Proof: `05_terms_of_service_user-agreement-terms-of-service-for-prop.html` §User Agreement (85ef75103cf9) |
 | **PubMatic Inc.** (`pubmatic.com`)<br>`L3: Conditional / Verify` | Conditional automated access rules (ToS/robots.txt). Authorized Agent: yes (signed_written_permission, power_of_attorney, identity_verification). [Portal: ketch \| GPC: yes \| llms.txt] Proof: `02_dsar_page_your-privacy-choices-pubmatic.html` §How to Make a Data Subject Rights Reque… (16aae417e64c) |

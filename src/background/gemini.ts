@@ -30,7 +30,7 @@ CRITICAL RESEARCH RULES — FOLLOW STRICTLY:
   Do NOT mark "userSideAssistantAddressed" as true unless the text specifically addresses user-side assistants, browser extensions, or assistive tools (not just generic crawlers or AI training).
 - For DSAR assistance, carefully distinguish:
   (a) Authorized Agent rules (e.g., CCPA/CPRA/Delete Act: whether authorized agents are allowed, and what requirements apply such as signed written permission, power of attorney, notarization, or direct consumer verification),
-  (b) Restrictions on automated or bulk third-party DSAR submissions,
+  (b) Restrictions on automated or bulk third-party DSAR submissions. Do NOT set "automatedDsarSubmissionProhibited" to "yes" based solely on annual CCPA/CPRA metrics footnotes explaining that historical requests from a third-party automated deletion service could not be processed due to missing identity verification; "yes" requires an explicit policy rule or DSAR form restriction prohibiting automated or bulk submissions,
   (c) Any mention of AI/automated tools assisting a consumer in submitting a DSAR,
   (d) Recognition of Global Privacy Control (GPC) or Universal Opt-Out preference signals.
 - EVERY non-"silent_or_ambiguous" determination MUST be supported by one or more exact, unedited verbatim quotes copied character-for-character from the provided documents (or attached PDFs), along with the exact sourceUrl and section heading.
