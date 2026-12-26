@@ -112,18 +112,23 @@ describe('content scripts: challenge detector, link discovery, and HTML freezer'
     expect(pdfs.map((p) => p.role)).toEqual(['authorized_agent_form', 'privacy_policy']);
   });
 
-  it('extracts relevant Depth-2 policy/DSAR links while filtering regulatory, locale, and marketing noise', () => {
+  it('extracts relevant Depth-2 policy/DSAR links using strict 4-tier priority while filtering noise', () => {
     const doc = new DOMParser().parseFromString(
       `<!DOCTYPE html><html><body>
         <main>
-          <a href="/authorized-agent-instructions">Authorized Agent Instructions</a>
+          <a href="/dpa">Data Processing Addendum</a>
+          <a href="/consumer-privacy-policy">Consumer Privacy Policy</a>
           <a href="/state-privacy-addendum">US State Privacy Addendum</a>
+          <a href="/authorized-agent-instructions">Authorized Agent Instructions</a>
           <a href="https://privacyportal.onetrust.com/webform/999">Submit Privacy Request</a>
           <a href="https://globalprivacycontrol.org/">Global Privacy Control</a>
           <a href="https://oag.ca.gov/privacy/ccpa">California AG CCPA</a>
-          <a href="https://optout.aboutads.info/">DAA Opt-Out</a>
+          <a href="https://thenai.org/how-to-opt-out/">NAI Opt-Out</a>
+          <a href="https://www.akamai.com/privacy">Akamai Privacy</a>
           <a href="/fr/privacy-policy">French Privacy Policy</a>
+          <a href="https://fr.broker.example/data-requests">French Subdomain Requests</a>
           <a href="/blog/company-news">Our Blog</a>
+          <a href="/hire/legal-writers">Hire Legal Writers</a>
           <a href="/cookie-settings">Cookie Settings</a>
           <a href="/docs/privacy-notice.pdf">Privacy PDF</a>
         </main>
@@ -137,12 +142,22 @@ describe('content scripts: challenge detector, link discovery, and HTML freezer'
     expect(urls).toContain('https://broker.example/state-privacy-addendum');
     expect(urls).toContain('https://privacyportal.onetrust.com/webform/999');
 
-    // Noise and external reference domains must be filtered out
+    // Strict 4-tier priority order: Tier 1 (DSAR/Portal) > Tier 2 (State/ToS) > Tier 3 (Privacy) > Tier 4 (DPA/Hub)
+    expect(depth2[0].role).toBe('dsar_page');
+    expect(depth2[1].role).toBe('dsar_page');
+    expect(depth2[2].role).toBe('california_privacy_notice');
+    expect(depth2[3].role).toBe('privacy_policy');
+    expect(depth2[4].role).toBe('other');
+
+    // Noise, locale paths/subdomains, and external reference domains must be filtered out
     expect(urls.some((u) => u.includes('globalprivacycontrol.org'))).toBe(false);
     expect(urls.some((u) => u.includes('oag.ca.gov'))).toBe(false);
-    expect(urls.some((u) => u.includes('aboutads.info'))).toBe(false);
+    expect(urls.some((u) => u.includes('thenai.org'))).toBe(false);
+    expect(urls.some((u) => u.includes('akamai.com'))).toBe(false);
     expect(urls.some((u) => u.includes('/fr/'))).toBe(false);
+    expect(urls.some((u) => u.includes('fr.broker.example'))).toBe(false);
     expect(urls.some((u) => u.includes('/blog/'))).toBe(false);
+    expect(urls.some((u) => u.includes('/hire/'))).toBe(false);
     expect(urls.some((u) => u.includes('cookie-settings'))).toBe(false);
     expect(urls.some((u) => u.endsWith('.pdf'))).toBe(false);
     expect(depth2.every((l) => l.depth === 2)).toBe(true);

@@ -1,6 +1,31 @@
 import { normalizeDomain, normalizeUrl } from '../shared/hash';
 import type { DiscoveredLink, DiscoveredPdfLink, PageRole } from '../shared/types';
 
+/**
+ * Deterministic Link & Policy PDF Discovery (Boolean Admission Filters + 4-Tier Priority Ranking)
+ *
+ * Stage 1 — Boolean Admission Filters (pass/drop):
+ *   - Valid http/https HTML URL (strips #hash and utm/fbclid/gclid tracking params; excludes static assets).
+ *   - Same-language filter (if current page is English, skips non-English locale paths and subdomains).
+ *   - Domain & portal scope (same registrable site, whitelisted 3rd-party DSAR portals, or in Depth 2
+ *     a non-blacklisted external domain only when BOTH anchor text and URL match a legal/privacy rule).
+ *   - Noise exclusions (cookie-only settings/policies, marketing/blog/hiring paths, >110-char anchors).
+ *
+ * Stage 2 — 4-Tier Priority Ordering (strictly lexicographic, no arbitrary magic weights):
+ *   - Tier 1 (Highest): DSAR / Opt-Out / Authorized Agent / Whitelisted 3rd-Party DSAR Portals
+ *   - Tier 2:           California / State Privacy Notices & Terms of Service / AI Terms
+ *   - Tier 3:           General / Consumer / Product Privacy Policies
+ *   - Tier 4 (Lowest):  Legal / Trust Centers, DPA, Subprocessors, Privacy FAQ
+ *
+ * Tie-breakers within the same priority tier:
+ *   1. Whitelisted 3rd-party DSAR portal (for DSAR role), then same-site before off-domain.
+ *   2. Dual match (both anchor text AND URL match) before single match.
+ *   3. (Depth 1 homepage only) Footer/Nav before main body — disabled in Depth 2.
+ *   4. Shorter canonical anchor text before verbose text.
+ */
+
+export type PriorityTier = 1 | 2 | 3 | 4;
+
 const KNOWN_DSAR_PORTAL_HOSTS = [
   'onetrust.com',
   'trustarc.com',
@@ -14,8 +39,8 @@ const KNOWN_DSAR_PORTAL_HOSTS = [
 ];
 
 /**
- * External regulatory, opt-out alliance, browser, and social/reference domains frequently linked
- * inside Privacy Policies that must NEVER be crawled as a broker's own Depth-2 policy pages.
+ * External regulatory, opt-out alliance, payment/CDN, browser, and social reference domains
+ * frequently linked inside Privacy Policies that must never be crawled as a broker's own policy pages.
  */
 const EXCLUDED_EXTERNAL_REFERENCE_HOSTS = [
   'gov',
@@ -29,6 +54,7 @@ const EXCLUDED_EXTERNAL_REFERENCE_HOSTS = [
   'allaboutcookies.org',
   'aboutcookies.org',
   'networkadvertising.org',
+  'thenai.org',
   'aboutads.info',
   'youradchoices.com',
   'youronlinechoices.eu',
@@ -55,6 +81,10 @@ const EXCLUDED_EXTERNAL_REFERENCE_HOSTS = [
   'tiktok.com',
   'amazon.com',
   'cloudflare.com',
+  'akamai.com',
+  'paypal.com',
+  'klarna.com',
+  'stripe.com',
   'recaptcha.net',
   'hcaptcha.com',
   'cookiebot.com',
@@ -64,96 +94,69 @@ const EXCLUDED_EXTERNAL_REFERENCE_HOSTS = [
 ];
 
 const NOISE_PATH_PATTERN =
-  /\/(blog|blogs|news|press|press-releases|careers|jobs|pricing|demo|request-demo|login|signin|sign-in|signup|sign-up|register|cart|checkout|webinar|webinars|events|investors|podcast|videos|case-studies|customers|partners|integrations|solutions|products|shop|store)\b/i;
+  /\/(blog|blogs|news|press|press-releases|careers|jobs|hire|pricing|demo|request-demo|login|signin|sign-in|signup|sign-up|register|cart|checkout|webinar|webinars|events|investors|podcast|videos|case-studies|customers|partners|integrations|solutions|products|shop|store)\b/i;
 
 const NON_ENGLISH_LOCALE_PATH =
   /^\/(fr|de|es|it|pt|nl|ja|ko|zh|zh-cn|zh-tw|ru|pl|sv|da|fi|no|tr|ar|cs|hu|ro|uk|vi|th|id|he|el|fr-fr|fr-ca|de-de|es-es|es-mx|pt-br|it-it)(\/|$)/i;
 
+const NON_ENGLISH_LOCALE_SUBDOMAIN =
+  /^(fr|de|es|it|pt|nl|ja|ko|zh|ru|pl|sv|da|fi|no|tr|ar|cs|hu|ro|uk|vi|th|id|he|el)\./i;
+
 const NON_HTML_ASSET_EXT =
   /\.(jpg|jpeg|png|gif|svg|webp|ico|mp4|mp3|wav|zip|gz|tar|dmg|exe|doc|docx|xls|xlsx|ppt|pptx|csv|json|xml|css|js|woff|woff2|ttf|eot|pdf)$/i;
 
-interface RoleRule {
+const COOKIE_ONLY_PATTERN = /cookie[-_\s]?policy|cookie[-_\s]?settings|cookie[-_\s]?preferences/i;
+
+interface RoleMatcher {
   role: PageRole;
-  textPatterns: Array<{ re: RegExp; weight: number }>;
-  urlPatterns: Array<{ re: RegExp; weight: number }>;
-  negativePatterns?: RegExp[];
+  priorityTier: PriorityTier;
+  textRe: RegExp;
+  urlRe: RegExp;
+  excludeRe?: RegExp;
 }
 
-const ROLE_RULES: RoleRule[] = [
-  {
-    role: 'california_privacy_notice',
-    textPatterns: [
-      { re: /\bcalifornia\s+(privacy|consumer|notice|rights)\b/i, weight: 45 },
-      { re: /\bccpa\b|\bcpra\b/i, weight: 38 },
-      { re: /\bnotice\s+at\s+collection\b/i, weight: 40 },
-      { re: /\bstate\s+privacy\s+(notice|rights|addendum)\b/i, weight: 35 },
-      { re: /\bprivacy\s+notice\s+for\s+california\b/i, weight: 45 },
-    ],
-    urlPatterns: [
-      { re: /california[-_]?privacy|ccpa|cpra|notice[-_]?at[-_]?collection|state[-_]?privacy/i, weight: 42 },
-    ],
-  },
+// Ordered strictly from Priority Tier 1 (highest) to Tier 4 (lowest)
+const ROLE_MATCHERS: RoleMatcher[] = [
   {
     role: 'dsar_page',
-    textPatterns: [
-      { re: /\bdo\s+not\s+sell(\s+or\s+share)?\b/i, weight: 50 },
-      { re: /\byour\s+privacy\s+choices\b/i, weight: 46 },
-      { re: /\bopt[\s-]*out\b/i, weight: 44 },
-      { re: /\bdelete\s+my\s+(data|info|information|personal)\b/i, weight: 48 },
-      { re: /\bremove\s+my\s+(info|information|data|listing|profile)\b/i, weight: 48 },
-      { re: /\bdsar\b|\bdata\s+subject\s+(access|request)\b/i, weight: 50 },
-      { re: /\bprivacy\s+request\b|\bexercise\s+your\s+(privacy\s+)?rights\b/i, weight: 42 },
-      { re: /\bsubmit\s+a\s+request\b|\brequest\s+data\s+deletion\b/i, weight: 40 },
-      { re: /\bauthorized\s+agent\b/i, weight: 38 },
-    ],
-    urlPatterns: [
-      { re: /opt[-_]?out|do[-_]?not[-_]?sell|donotsell|dsar|privacy[-_]?choices|privacy[-_]?request|data[-_]?request|delete|remove|suppress/i, weight: 44 },
-    ],
-    negativePatterns: [/cookie[-_]?policy|cookie[-_]?settings/i],
+    priorityTier: 1,
+    textRe:
+      /\b(authorized\s+agent|do\s+not\s+sell(\s+or\s+share)?|your\s+privacy\s+choices|opt[\s-]*out|delete\s+my\s+(data|info|information|personal)|remove\s+my(\s+(info|information|data|listing|profile))?|dsar|data\s+subject\s+(access|request|rights)|privacy\s+(request|portal|rights\s+form)|submit\s+a\s+request|request\s+data\s+deletion|exercise\s+your\s+(privacy\s+)?rights)\b/i,
+    urlRe:
+      /authorized[-_]?agent|do[-_]?not[-_]?sell|donotsell|privacy[-_]?choices|opt[-_]?out|optout|dsar|data[-_]?request|privacy[-_]?request|privacy[-_]?portal|delete|remove|suppress/i,
   },
   {
-    role: 'privacy_policy',
-    textPatterns: [
-      { re: /^\s*privacy\s+policy\s*$/i, weight: 55 },
-      { re: /^\s*privacy\s+notice\s*$/i, weight: 52 },
-      { re: /\bprivacy\s+(policy|notice|statement)\b/i, weight: 44 },
-      { re: /^\s*privacy\s*$/i, weight: 32 },
-    ],
-    urlPatterns: [
-      { re: /\/privacy[-_]?policy(\b|\/|$)/i, weight: 50 },
-      { re: /\/privacy[-_]?notice(\b|\/|$)/i, weight: 46 },
-      { re: /\/privacy(\b|\/|$)/i, weight: 36 },
-    ],
-    negativePatterns: [/california|ccpa|cpra|cookie|opt[-_]?out|do[-_]?not[-_]?sell/i],
+    role: 'california_privacy_notice',
+    priorityTier: 2,
+    textRe:
+      /\b(california\s+(privacy|consumer|notice|rights)|privacy\s+notice\s+for\s+california|ccpa|cpra|notice\s+at\s+collection|state\s+privacy\s+(notice|rights|addendum|policy)|u\.?s\.?\s+state\s+privacy|supplemental\s+privacy|consumer\s+health\s+data)\b/i,
+    urlRe:
+      /california[-_]?privacy|privacy\/california|ccpa|cpra|notice[-_]?at[-_]?collection|state[-_]?privacy|us[-_]?state|supplemental[-_]?privacy|consumer[-_]?health/i,
   },
   {
     role: 'terms_of_service',
-    textPatterns: [
-      { re: /^\s*terms\s+of\s+(service|use)\s*$/i, weight: 55 },
-      { re: /\bterms\s+of\s+(service|use)\b/i, weight: 46 },
-      { re: /\bterms\s*(?:&|and)\s*conditions\b/i, weight: 44 },
-      { re: /\bacceptable\s+use\s+policy\b/i, weight: 40 },
-      { re: /\buser\s+agreement\b|\blegal\s+terms\b/i, weight: 36 },
-      { re: /^\s*terms\s*$/i, weight: 30 },
-    ],
-    urlPatterns: [
-      { re: /\/terms[-_]?of[-_]?(service|use)/i, weight: 50 },
-      { re: /\/terms[-_]?and[-_]?conditions/i, weight: 46 },
-      { re: /\/(tos|tou|terms|legal[-_]?terms|acceptable[-_]?use)(\b|\/|$)/i, weight: 40 },
-    ],
+    priorityTier: 2,
+    textRe:
+      /\b(terms\s+of\s+(service|use)|terms\s*(?:&|and)\s*conditions|acceptable\s+use(\s+policy)?|user\s+agreement|website\s+terms|legal\s+terms|ai\s+(policy|terms|principles|addendum|notice)|artificial\s+intelligence\s+(policy|terms|principles|addendum)|automated\s+access)\b|^\s*terms\s*$/i,
+    urlRe:
+      /terms[-_]?of[-_]?(service|use)|terms[-_]?and[-_]?conditions|acceptable[-_]?use|user[-_]?agreement|legal[-_]?terms|ai[-_]?policy|\/(tos|tou|terms)(\b|\/|$)/i,
+  },
+  {
+    role: 'privacy_policy',
+    priorityTier: 3,
+    textRe:
+      /\b(privacy\s+(policy|notice|statement|addendum|center|hub)|consumer\s+privacy|product\s+privacy|platform\s+privacy|data\s+privacy\s+(policy|notice)|services\s+privacy)\b|^\s*privacy\s*$/i,
+    urlRe:
+      /privacy[-_]?(policy|notice|statement|addendum|center)|consumer[-_]?privacy|platform[-_]?privacy|product[-_]?privacy|\/privacy(\b|\/|$)/i,
+    excludeRe: /opt[-_]?out|do[-_]?not[-_]?sell/i,
   },
   {
     role: 'other',
-    textPatterns: [
-      { re: /^\s*(legal|legal\s+(center|hub|notices?|info)|trust\s+center|privacy\s+center)\s*$/i, weight: 44 },
-      { re: /\b(ai|artificial\s+intelligence)\s+(policy|terms|principles|addendum|notice)\b/i, weight: 48 },
-      { re: /\bdata\s+processing\s+(addendum|agreement)\b|\bdpa\b/i, weight: 36 },
-      { re: /\bconsumer\s+health\s+data\s+privacy\b/i, weight: 38 },
-      { re: /\bsupplemental\s+privacy\b|\bprivacy\s+addendum\b/i, weight: 42 },
-    ],
-    urlPatterns: [
-      { re: /\/(legal|legal-center|trust-center|privacy-center|ai-policy|acceptable-use|consumer-health-privacy)(\b|\/|$)/i, weight: 38 },
-    ],
+    priorityTier: 4,
+    textRe:
+      /^\s*(legal|legal\s+(center|hub|notices?|info|policies)|trust\s+center|privacy\s+center)\s*$|\b(legal\s+(center|notices?|hub|policies)|trust\s+center|data\s+processing\s+(addendum|agreement)|\bdpa\b|subprocessors?|privacy\s+faq|rights\s+faq)\b/i,
+    urlRe:
+      /\/(legal|legal-center|trust-center|privacy-center|dpa|data-processing|privacy-faq)(\b|\/|$)/i,
   },
 ];
 
@@ -176,20 +179,56 @@ function getBaseRegistrableDomain(hostname: string): string {
   return parts.slice(-2).join('.');
 }
 
+function isExcludedExternalReferenceHost(hostname: string): boolean {
+  const lower = hostname.toLowerCase().replace(/^www\./, '');
+  return EXCLUDED_EXTERNAL_REFERENCE_HOSTS.some(
+    (blocked) => lower === blocked || lower.endsWith(`.${blocked}`),
+  );
+}
+
 /**
- * Scans links on a page and scores candidates for Privacy Policy, Terms of Service,
- * DSAR / Opt-Out, and California / State Privacy Notice.
- * Automatically selects the highest-scoring link for each category (up to maxAutoSelect).
+ * Encodes the 4-tier priority tuple strictly lexicographically into a single numeric rank
+ * so cross-page queues sort identically by (priorityTier, isPortal, isSameSite, dualMatch,
+ * depth1FooterTieBreaker, shorterCanonicalText).
  */
-export function discoverPolicyLinks(
+function computeLexicographicRank(params: {
+  priorityTier: PriorityTier;
+  role: PageRole;
+  isKnownDsarPortal: boolean;
+  isSameSite: boolean;
+  dualMatch: boolean;
+  location: 'footer' | 'nav' | 'header' | 'main';
+  depth: 1 | 2;
+  textLength: number;
+}): number {
+  const tierBase = (5 - params.priorityTier) * 1000; // Tier 1=4000, Tier 2=3000, Tier 3=2000, Tier 4=1000
+  const portalTie = params.role === 'dsar_page' && params.isKnownDsarPortal ? 400 : 0;
+  const siteTie = params.isSameSite ? 200 : 0;
+  const dualTie = params.dualMatch ? 100 : 0;
+  const depth1FooterTie =
+    params.depth === 1 && (params.location === 'footer' || params.location === 'nav') ? 50 : 0;
+  const canonicalLengthTie = Math.max(0, 40 - Math.min(40, Math.floor(params.textLength / 3)));
+  return tierBase + portalTie + siteTie + dualTie + depth1FooterTie + canonicalLengthTie;
+}
+
+function discoverByPriorityTiers(
   doc: Document,
   pageUrl: string,
-  maxAutoSelect = 4,
+  depth: 1 | 2,
 ): DiscoveredLink[] {
+  const pageNorm = normalizeUrl(pageUrl);
   const pageDomain = normalizeDomain(pageUrl);
   const pageBaseDomain = getBaseRegistrableDomain(pageDomain);
-  const anchors = Array.from(doc.querySelectorAll<HTMLAnchorElement>('a[href]'));
+  let pagePath = '/';
+  try {
+    pagePath = new URL(pageNorm).pathname;
+  } catch {
+    // ignore
+  }
+  const sourceIsNonEnglish =
+    NON_ENGLISH_LOCALE_PATH.test(pagePath) || NON_ENGLISH_LOCALE_SUBDOMAIN.test(pageDomain);
 
+  const anchors = Array.from(doc.querySelectorAll<HTMLAnchorElement>('a[href]'));
   const bestByUrl = new Map<string, DiscoveredLink>();
 
   for (const anchor of anchors) {
@@ -204,13 +243,54 @@ export function discoverPolicyLinks(
       continue;
     }
 
+    let parsed: URL;
     let resolvedUrl: string;
     try {
-      const parsed = new URL(rawHref, pageUrl);
+      parsed = new URL(rawHref, pageUrl);
       if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') continue;
       parsed.hash = '';
+      for (const param of [
+        'utm_source',
+        'utm_medium',
+        'utm_campaign',
+        'utm_term',
+        'utm_content',
+        'fbclid',
+        'gclid',
+      ]) {
+        parsed.searchParams.delete(param);
+      }
       resolvedUrl = normalizeUrl(parsed.toString());
     } catch {
+      continue;
+    }
+
+    // Boolean filters: self-link, static asset, non-English locale path or subdomain
+    if (resolvedUrl === pageNorm) continue;
+    if (NON_HTML_ASSET_EXT.test(parsed.pathname)) continue;
+
+    const linkDomain = normalizeDomain(resolvedUrl);
+    if (
+      !sourceIsNonEnglish &&
+      (NON_ENGLISH_LOCALE_PATH.test(parsed.pathname) ||
+        NON_ENGLISH_LOCALE_SUBDOMAIN.test(linkDomain))
+    ) {
+      continue;
+    }
+
+    const linkBaseDomain = getBaseRegistrableDomain(linkDomain);
+    const isSameSite = linkBaseDomain === pageBaseDomain;
+    const isKnownDsarPortal = KNOWN_DSAR_PORTAL_HOSTS.some(
+      (h) => linkDomain === h || linkDomain.endsWith(`.${h}`),
+    );
+
+    if (depth === 1 && !isSameSite && !isKnownDsarPortal) continue;
+    if (
+      depth === 2 &&
+      !isSameSite &&
+      !isKnownDsarPortal &&
+      isExcludedExternalReferenceHost(linkDomain)
+    ) {
       continue;
     }
 
@@ -224,82 +304,83 @@ export function discoverPolicyLinks(
       .replace(/\s+/g, ' ')
       .trim();
 
-    if (!linkText && !/privacy|terms|tos|opt[-_]?out|dsar|ccpa|delete/i.test(resolvedUrl)) {
-      continue;
-    }
+    if (linkText.length > 110) continue;
 
-    const linkDomain = normalizeDomain(resolvedUrl);
-    const linkBaseDomain = getBaseRegistrableDomain(linkDomain);
-    const isSameSite = linkBaseDomain === pageBaseDomain;
-    const isKnownDsarPortal = KNOWN_DSAR_PORTAL_HOSTS.some(
-      (h) => linkDomain === h || linkDomain.endsWith(`.${h}`),
-    );
-
-    // Skip unrelated third-party outbound links unless they are known DSAR/privacy portals
-    if (!isSameSite && !isKnownDsarPortal) {
+    const combined = `${linkText} ${parsed.pathname}`;
+    if (COOKIE_ONLY_PATTERN.test(combined)) continue;
+    if (
+      NOISE_PATH_PATTERN.test(parsed.pathname) &&
+      !/privacy|terms|tos|dsar|opt[-_]?out|ccpa|cpra|agent|acceptable[-_]?use|ai[-_]?policy/i.test(
+        combined,
+      )
+    ) {
       continue;
     }
 
     const location = getAnchorLocation(anchor);
-    const locationBoost =
-      location === 'footer' ? 18 : location === 'nav' ? 10 : location === 'header' ? 8 : 2;
 
-    let bestRole: PageRole | null = null;
-    let bestScore = 0;
+    let matchedLink: DiscoveredLink | null = null;
+    for (const matcher of ROLE_MATCHERS) {
+      const textHit = matcher.textRe.test(linkText);
+      const urlHit = matcher.urlRe.test(resolvedUrl);
+      if (!textHit && !urlHit) continue;
+      if (matcher.excludeRe && matcher.excludeRe.test(combined)) continue;
 
-    for (const rule of ROLE_RULES) {
-      let score = 0;
-      for (const tp of rule.textPatterns) {
-        if (tp.re.test(linkText)) {
-          score = Math.max(score, tp.weight);
-        }
-      }
-      for (const up of rule.urlPatterns) {
-        if (up.re.test(resolvedUrl)) {
-          score += up.weight;
-          break;
-        }
+      // Off-domain non-portal links in Depth 2 require BOTH anchor text & URL path match
+      if (depth === 2 && !isSameSite && !isKnownDsarPortal && !(textHit && urlHit)) {
+        continue;
       }
 
-      if (score === 0) continue;
+      const displayText = linkText || resolvedUrl;
+      const rank = computeLexicographicRank({
+        priorityTier: matcher.priorityTier,
+        role: matcher.role,
+        isKnownDsarPortal,
+        isSameSite,
+        dualMatch: textHit && urlHit,
+        location,
+        depth,
+        textLength: displayText.length,
+      });
 
-      if (rule.negativePatterns?.some((neg) => neg.test(linkText) || neg.test(resolvedUrl))) {
-        score -= 22;
-      }
-
-      if (isSameSite) score += 10;
-      if (rule.role === 'dsar_page' && isKnownDsarPortal) score += 28;
-      score += locationBoost;
-
-      // Penalize very long promotional anchor text
-      if (linkText.length > 80) score -= 12;
-
-      if (score > bestScore) {
-        bestScore = score;
-        bestRole = rule.role;
-      }
-    }
-
-    if (!bestRole || bestScore < 35) continue;
-
-    const existing = bestByUrl.get(resolvedUrl);
-    if (!existing || bestScore > existing.score) {
-      bestByUrl.set(resolvedUrl, {
+      matchedLink = {
         url: resolvedUrl,
-        text: linkText || resolvedUrl,
-        role: bestRole,
-        score: bestScore,
+        text: displayText,
+        role: matcher.role,
+        score: rank,
         location,
         autoSelected: false,
-        depth: 1,
+        depth,
         discoveredFromUrl: pageUrl,
-      });
+      };
+      break;
+    }
+
+    if (!matchedLink) continue;
+
+    const existing = bestByUrl.get(resolvedUrl);
+    if (!existing || matchedLink.score > existing.score) {
+      bestByUrl.set(resolvedUrl, matchedLink);
     }
   }
 
-  const allCandidates = Array.from(bestByUrl.values()).sort((a, b) => b.score - a.score);
+  return Array.from(bestByUrl.values()).sort((a, b) => {
+    if (b.score !== a.score) return b.score - a.score;
+    return a.url.localeCompare(b.url);
+  });
+}
 
-  // Auto-select top candidate for each core role in priority order (Depth-1)
+/**
+ * Depth-1 discovery: applies Boolean admission filters + 4-tier priority ranking, then
+ * guarantees core role coverage by auto-selecting the top link for each core role (up to maxAutoSelect).
+ */
+export function discoverPolicyLinks(
+  doc: Document,
+  pageUrl: string,
+  maxAutoSelect = 5,
+): DiscoveredLink[] {
+  const allCandidates = discoverByPriorityTiers(doc, pageUrl, 1);
+
   const roleOrder: PageRole[] = [
     'privacy_policy',
     'terms_of_service',
@@ -324,199 +405,17 @@ export function discoverPolicyLinks(
   return allCandidates.slice(0, 20);
 }
 
-function isExcludedExternalReferenceHost(hostname: string): boolean {
-  const lower = hostname.toLowerCase().replace(/^www\./, '');
-  return EXCLUDED_EXTERNAL_REFERENCE_HOSTS.some(
-    (blocked) => lower === blocked || lower.endsWith(`.${blocked}`),
-  );
-}
-
-const DEPTH2_RULES: Array<{
-  role: PageRole;
-  textRe: RegExp;
-  urlRe: RegExp;
-  weight: number;
-}> = [
-  {
-    role: 'dsar_page',
-    textRe:
-      /\b(authorized\s+agent|do\s+not\s+sell|your\s+privacy\s+choices|opt[\s-]*out|delete\s+my\s+(data|info|information)|remove\s+my|dsar|data\s+subject\s+(access|request|rights)|privacy\s+(request|portal|rights\s+form)|submit\s+a\s+request|exercise\s+your\s+rights)\b/i,
-    urlRe:
-      /authorized[-_]?agent|do[-_]?not[-_]?sell|donotsell|privacy[-_]?choices|opt[-_]?out|optout|dsar|data[-_]?request|privacy[-_]?request|privacy[-_]?portal|delete|remove|suppress/i,
-    weight: 60,
-  },
-  {
-    role: 'california_privacy_notice',
-    textRe:
-      /\b(california\s+(privacy|consumer|notice|rights)|ccpa|cpra|notice\s+at\s+collection|state\s+privacy\s+(notice|rights|addendum|policy)|u\.?s\.?\s+state\s+privacy|supplemental\s+privacy|consumer\s+health\s+data)\b/i,
-    urlRe:
-      /california[-_]?privacy|ccpa|cpra|notice[-_]?at[-_]?collection|state[-_]?privacy|us[-_]?state|supplemental[-_]?privacy|consumer[-_]?health/i,
-    weight: 54,
-  },
-  {
-    role: 'terms_of_service',
-    textRe:
-      /\b(terms\s+of\s+(service|use)|terms\s*(?:&|and)\s*conditions|acceptable\s+use|user\s+agreement|website\s+terms|legal\s+terms|ai\s+(policy|terms|addendum)|automated\s+access)\b/i,
-    urlRe:
-      /terms[-_]?of[-_]?(service|use)|terms[-_]?and[-_]?conditions|acceptable[-_]?use|user[-_]?agreement|ai[-_]?policy|\/(tos|tou|terms)(\b|\/|$)/i,
-    weight: 52,
-  },
-  {
-    role: 'privacy_policy',
-    textRe:
-      /\b(privacy\s+(policy|notice|statement|addendum|center|hub)|consumer\s+privacy|product\s+privacy|platform\s+privacy|data\s+privacy\s+(policy|notice)|services\s+privacy)\b/i,
-    urlRe:
-      /privacy[-_]?(policy|notice|statement|addendum|center)|consumer[-_]?privacy|platform[-_]?privacy|product[-_]?privacy|\/privacy(\b|\/|$)/i,
-    weight: 48,
-  },
-  {
-    role: 'other',
-    textRe:
-      /\b(legal\s+(center|notices?|hub|policies)|trust\s+center|data\s+processing\s+(addendum|agreement)|subprocessors?|privacy\s+faq|rights\s+faq)\b/i,
-    urlRe: /\/(legal|legal-center|trust-center|dpa|data-processing|privacy-faq)(\b|\/|$)/i,
-    weight: 38,
-  },
-];
-
 /**
- * Extracts high-relevance Depth-2 HTML links from a captured Depth-1 policy/legal/DSAR page,
- * aggressively filtering out external regulatory/opt-out-alliance links, non-English locale duplicates,
- * marketing/blog noise, and non-HTML assets.
+ * Depth-2 discovery: applies Boolean admission filters + strict 4-tier priority ordering
+ * (Tier 1 DSAR/Agent -> Tier 2 CA/State & ToS/AI -> Tier 3 Privacy -> Tier 4 Legal Hub/DPA/FAQ)
+ * with no footer/nav boosts.
  */
 export function discoverDepth2PolicyLinks(
   doc: Document,
   pageUrl: string,
   maxCandidates = 16,
 ): DiscoveredLink[] {
-  const pageNorm = normalizeUrl(pageUrl);
-  const pageDomain = normalizeDomain(pageUrl);
-  const pageBaseDomain = getBaseRegistrableDomain(pageDomain);
-  let pagePath = '/';
-  try {
-    pagePath = new URL(pageNorm).pathname;
-  } catch {
-    // ignore
-  }
-  const sourceIsNonEnglishLocale = NON_ENGLISH_LOCALE_PATH.test(pagePath);
-
-  const anchors = Array.from(doc.querySelectorAll<HTMLAnchorElement>('a[href]'));
-  const bestByUrl = new Map<string, DiscoveredLink>();
-
-  for (const anchor of anchors) {
-    const rawHref = (anchor.getAttribute('href') || '').trim();
-    if (
-      !rawHref ||
-      rawHref.startsWith('#') ||
-      rawHref.startsWith('mailto:') ||
-      rawHref.startsWith('tel:') ||
-      rawHref.startsWith('javascript:')
-    ) {
-      continue;
-    }
-
-    let parsed: URL;
-    let resolvedUrl: string;
-    try {
-      parsed = new URL(rawHref, pageUrl);
-      if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') continue;
-      parsed.hash = '';
-      // Strip common analytics tracking params to avoid duplicate captures
-      for (const param of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'fbclid', 'gclid']) {
-        parsed.searchParams.delete(param);
-      }
-      resolvedUrl = normalizeUrl(parsed.toString());
-    } catch {
-      continue;
-    }
-
-    if (resolvedUrl === pageNorm) continue;
-    if (NON_HTML_ASSET_EXT.test(parsed.pathname)) continue;
-    if (!sourceIsNonEnglishLocale && NON_ENGLISH_LOCALE_PATH.test(parsed.pathname)) continue;
-
-    const linkDomain = normalizeDomain(resolvedUrl);
-    const linkBaseDomain = getBaseRegistrableDomain(linkDomain);
-    const isSameSite = linkBaseDomain === pageBaseDomain;
-    const isKnownDsarPortal = KNOWN_DSAR_PORTAL_HOSTS.some(
-      (h) => linkDomain === h || linkDomain.endsWith(`.${h}`),
-    );
-
-    if (!isSameSite && !isKnownDsarPortal && isExcludedExternalReferenceHost(linkDomain)) {
-      continue;
-    }
-
-    const linkText = (
-      anchor.innerText ||
-      anchor.textContent ||
-      anchor.getAttribute('aria-label') ||
-      anchor.getAttribute('title') ||
-      ''
-    )
-      .replace(/\s+/g, ' ')
-      .trim();
-
-    if (linkText.length > 110) continue;
-
-    // Skip obvious marketing/noise URLs unless link text explicitly signals legal/privacy/DSAR
-    const combinedCheck = `${linkText} ${parsed.pathname}`;
-    if (
-      NOISE_PATH_PATTERN.test(parsed.pathname) &&
-      !/privacy|terms|tos|dsar|opt[-_]?out|ccpa|cpra|agent|acceptable[-_]?use|ai[-_]?policy/i.test(combinedCheck)
-    ) {
-      continue;
-    }
-    if (/cookie[-_]?policy|cookie[-_]?settings|cookie[-_]?preferences/i.test(combinedCheck)) {
-      continue;
-    }
-
-    let bestRole: PageRole | null = null;
-    let bestScore = 0;
-
-    for (const rule of DEPTH2_RULES) {
-      const textHit = rule.textRe.test(linkText);
-      const urlHit = rule.urlRe.test(resolvedUrl);
-      if (!textHit && !urlHit) continue;
-
-      // For off-domain links (e.g., parent company legal hub), require BOTH strong text & URL match or known DSAR portal
-      if (!isSameSite && !isKnownDsarPortal && !(textHit && urlHit)) {
-        continue;
-      }
-
-      let score = rule.weight;
-      if (textHit && urlHit) score += 20;
-      if (isSameSite) score += 12;
-      if (rule.role === 'dsar_page' && isKnownDsarPortal) score += 28;
-
-      const loc = getAnchorLocation(anchor);
-      // Inside a Depth-1 policy document, links in main body or nav/footer are all meaningful
-      if (loc === 'main') score += 8;
-      else if (loc === 'footer') score += 6;
-
-      if (score > bestScore) {
-        bestScore = score;
-        bestRole = rule.role;
-      }
-    }
-
-    if (!bestRole || bestScore < 48) continue;
-
-    const existing = bestByUrl.get(resolvedUrl);
-    if (!existing || bestScore > existing.score) {
-      bestByUrl.set(resolvedUrl, {
-        url: resolvedUrl,
-        text: linkText || resolvedUrl,
-        role: bestRole,
-        score: bestScore,
-        location: getAnchorLocation(anchor),
-        autoSelected: false,
-        depth: 2,
-        discoveredFromUrl: pageUrl,
-      });
-    }
-  }
-
-  return Array.from(bestByUrl.values())
-    .sort((a, b) => b.score - a.score)
-    .slice(0, maxCandidates);
+  return discoverByPriorityTiers(doc, pageUrl, 2).slice(0, maxCandidates);
 }
 
 const PDF_POLICY_INCLUDE =
@@ -562,14 +461,19 @@ export function discoverPolicyPdfLinks(doc: Document, pageUrl: string): Discover
 
     const combined = `${text} ${decodeURIComponent(resolvedUrl)}`;
     if (!PDF_POLICY_INCLUDE.test(combined)) continue;
-    if (PDF_POLICY_EXCLUDE.test(combined) && !/privacy|ccpa|cpra|agent|dsar|opt[\s_-]*out/i.test(combined)) {
+    if (
+      PDF_POLICY_EXCLUDE.test(combined) &&
+      !/privacy|ccpa|cpra|agent|dsar|opt[\s_-]*out/i.test(combined)
+    ) {
       continue;
     }
 
     let role: DiscoveredPdfLink['role'] = 'other';
     if (/authorized[\s_-]*agent|auth[\s_-]*agent/i.test(combined)) {
       role = 'authorized_agent_form';
-    } else if (/dsar|opt[\s_-]*out|delete|deletion|data[\s_-]*request|privacy[\s_-]*request/i.test(combined)) {
+    } else if (
+      /dsar|opt[\s_-]*out|delete|deletion|data[\s_-]*request|privacy[\s_-]*request/i.test(combined)
+    ) {
       role = 'dsar_page';
     } else if (/terms|tos|tou|acceptable[\s_-]*use/i.test(combined)) {
       role = 'terms_of_service';

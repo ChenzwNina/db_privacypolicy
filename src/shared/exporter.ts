@@ -91,6 +91,9 @@ export function buildBrokerTiersMarkdown(audits: BrokerAudit[]): string {
     `# Data Broker AI DSAR Feasibility Tiers (${audits.length} Domains / ${uniqueEntities} Entities)\n`,
   );
   lines.push(`Exported UTC: ${new Date().toISOString()}\n`);
+  lines.push(
+    'Methodology: 2-round BFS policy discovery (Boolean admission filters + strict 4-tier priority ranking, up to 12 subpages and 3 policy PDFs per broker), offline single-file HTML/PDF proof archiving, and Google Gemini structured analysis with verbatim quote verification.\n',
+  );
   lines.push('## Tier Summary\n');
   lines.push('| Tier | Domains | Description |');
   lines.push('| :--- | :---: | :--- |');
@@ -239,7 +242,7 @@ export function buildBrokerTiersPrintableHtml(audits: BrokerAudit[]): string {
 </head>
 <body>
   <h1>Data Broker AI DSAR Feasibility Tiers (${audits.length} Domains / ${uniqueEntities} Entities)</h1>
-  <div class="meta">Exported UTC: ${new Date().toISOString()} &middot; ${analyzedCount} analyzed active domains + ${unreachableCount} unreachable subdomains</div>
+  <div class="meta">Exported UTC: ${new Date().toISOString()} &middot; ${analyzedCount} analyzed active domains + ${unreachableCount} unreachable subdomains<br/>Methodology: 2-round BFS policy discovery (Boolean admission filters + strict 4-tier priority ranking, up to 12 subpages &amp; 3 PDFs/broker), frozen HTML/PDF proofs, and Google Gemini structured analysis.</div>
   <h2>Tier Summary</h2>
   <table>
     <thead><tr><th style="width:36%">Tier</th><th class="num">Domains</th><th>Description</th></tr></thead>

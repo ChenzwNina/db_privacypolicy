@@ -282,6 +282,9 @@ def write_broker_tiers_md(rows: list[dict[str, Any]], out_path: Path, unique_ent
     md.append(
         f"Generated UTC: {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%SZ')} via `npm run report` (`scripts/generate_report.py`).\n"
     )
+    md.append(
+        "Methodology: 2-round BFS policy discovery (Boolean admission filters + strict 4-tier priority ranking, up to 12 subpages and 3 policy PDFs per broker), offline single-file HTML/PDF proof archiving, and Google Gemini structured analysis with verbatim quote verification.\n"
+    )
     md.append("## Tier Summary\n")
     md.append("| Tier | Domains | Description |")
     md.append("| :--- | :---: | :--- |")
@@ -459,7 +462,7 @@ def build_printable_html(rows: list[dict[str, Any]], unique_entities_count: int)
 </head>
 <body>
   <h1>Data Broker AI DSAR Feasibility Tiers ({len(rows)} Domains / {unique_entities_count} Entities)</h1>
-  <div class="meta">Generated UTC: {generated_utc} &middot; {analyzed_cnt} analyzed active domains + {counts['NA_UNREACHABLE']} unreachable subdomains</div>
+  <div class="meta">Generated UTC: {generated_utc} &middot; {analyzed_cnt} analyzed active domains + {counts['NA_UNREACHABLE']} unreachable subdomains<br/>Methodology: 2-round BFS policy discovery (Boolean admission filters + strict 4-tier priority ranking, up to 12 subpages &amp; 3 PDFs/broker), frozen HTML/PDF proofs, and Google Gemini structured analysis.</div>
   <h2>Tier Summary</h2>
   <table>
     <thead><tr><th style="width:36%">Tier</th><th class="num">Domains</th><th>Description</th></tr></thead>

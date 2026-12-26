@@ -1,6 +1,8 @@
 # Data Broker AI DSAR Feasibility Tiers (131 Domains / 116 Entities)
 
-Generated UTC: 2026-12-26 00:39:33Z via `npm run report` (`scripts/generate_report.py`).
+Generated UTC: 2026-12-26 05:38:04Z via `npm run report` (`scripts/generate_report.py`).
+
+Methodology: 2-round BFS policy discovery (Boolean admission filters + strict 4-tier priority ranking, up to 12 subpages and 3 policy PDFs per broker), offline single-file HTML/PDF proof archiving, and Google Gemini structured analysis with verbatim quote verification.
 
 ## Tier Summary
 
