@@ -1,0 +1,3 @@
+broker_name,url,privacy_url,tos_url,dsar_url
+Example Broker One,https://example.com,,,
+Example Broker Two,https://example.org,https://example.org/privacy,https://example.org/terms,https://example.org/opt-out

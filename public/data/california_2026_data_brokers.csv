@@ -1,0 +1,626 @@
+broker_id,broker_name,dba,url,privacy_url,collects_precise_geolocation
+1000,01Advertising Inc.,,https://www.01advertising.com,https://www.01advertising.com/legal/dsar/,Yes
+1001,"Swarm Holdings, Inc.",,www.theswarm.com,https://www.theswarm.com/privacy,No
+1002,Acronymix LLC,,acronymix.com,Acronymix.com,Yes
+1003,"Brooks Integrated Marketing, LLC",,www.brooksim.com,https://www.brooksim.com/privacy-policy,No
+1004,"Bachmanity, Inc.",Aviato,aviato.co,https://www.aviato.co/legal/privacy,Yes
+1005,AggKnowledge Inc.,,aggknowledge.ai,https://www.aggknowledge.ai/privacypolicy,No
+1006,Global Source Data Solutions Inc,,gsdsi.com,https://gsdsi.com/privacy,Yes
+1007,"EAB Global, Inc.",,www.eab.com,https://eab.com/privacy-policy/,No
+1008,HealthWise Data,,https://www.healthwisedata.com,https://www.healthwisedata.com,No
+1009,"Compact Information Systems, LLC",Deep Sync,https://deepsync.com,https://privacy.deepsync.com; https://deepsync.com/privacy-policy/,No
+1010,DealerDirect LLC,FordDirect,www.forddirect.com,www.forddirectprivacy.com,No
+1011,"MedPro Systems, LLC",MedPro Systems,https://www.medprosystems.com,https://www.medprosystems.com/privacy-policy/; https://www.medprosystems.com/data-privacy-and-security-rationale-statement/,No
+1012,"SalesIntel Research, Inc.",,www.salesintel.io,www.salesintel.io,No
+1013,Vistar Media Inc.,,https://www.vistarmedia.com,https://www.vistarmedia.com,Yes
+1014,True Blue Analytics LLC,,trueblueanalytics.org,https://trueblueanalytics.org/,No
+1015,"OWMN, LTD.",BRIDGE,www.thebridgecorp.com,https://www.thebridgecorp.com/our-approach-to-data-privacy/; https://www.thebridgecorp.com/privacy-policy/; https://www.thebridgecorp.com/opt-out/,No
+1016,"BECAUSAL, INC.",,https://www.becausal.com,https://www.becausal.com/personal-information,Yes
+1017,"Aidentified, Inc.",,https://www.aidentified.com,https://www.aidentified.com/privacy--policy,No
+1018,Lookify.io,,https://lookify.io,https://lookify.io/ccpa-privacy-statement; https://lookify.io/privacy-policy,No
+1020,"InfoPay, Inc",InfoTracer; GoodCar; Propertychecker; EntityCheck; Sentinex; Courtcasefinder; Statecourts; Thepublicindex; IDStrong; CourtRecords; StateRecords; RecordsFinder,infopay.com; infotracer.com; propertychecker.com; goodcar.com; statecourts.org; courtcasefinder.com; thepublicindex.org; entitycheck.com; sentinex.org; idstrong.com; courtrecords.us; staterecords.org; recordsfinder.com,https://www.infopay.com/privacy; https://propertychecker.com/optout; https://recordsfinder.com/optout/; https://sentinex.com/optout; https://www.statecourts.org/optout/; https://staterecords.org/optout; https://thepublicindex.org/optout; https://courtcasefinder.com/optout; https://courtrecords.us/optout/; https://entitycheck.com/optout; https://goodcar.com/optout; https://members.idstrong.com/opt-out/; https://infotracer.com/optout/,No
+1021,"Ownco, LLC",MonitorBase,https://www.monitorbase.com,https://my.monitorbase.com/privacypolicy,No
+1022,Key Marketing Advantage,Key Marketing Advantage,www.keymarketingadvantage.com,https://keymarketingadvantage.com/do_not_use_my_personal_information; https://keymarketingadvantage.com/privacy_policy,No
+1023,Message Digital LLC,,https://messagedigital.com,https://messagedigital.com/my-data,No
+1024,Data Axle Inc.,Data Axle,https://www.data-axle.com,https://www.data-axle.com,No
+1025,"Consumerbase, LLC",Exact Data,https://www.exactdata.com,https://www.exactdata.com,No
+1026,"Epsilon Data Management, LLC",,www.epsilon.com,https://legal.epsilon.com/dsr/,No
+1027,Buyerlink Inc.,,www.buyerlink.co,www.buyerlink.co,Yes
+1028,People Data Labs,,peopledatalabs.com,https://privacy.peopledatalabs.com/policies?name=privacy-policy,No
+1029,"DonorBase, Inc.",DonorBase,www.donorbase.com,https://donorbase.com; https://www.dataaxlenonprofit.com/donorbase,No
+1030,"AutoWeb, Inc.",,www.autoweb.com,www.autoweb.com,Yes
+1031,"Valassis Communications, Inc.","Valassis Communications, Inc., an RRD Company",rrd.com,https://www.rrd.com/privacy-policy/valassis,Yes
+1032,Veeva Systems Inc.,,veeva.com,veeva.com/privacy,No
+1033,Unearth Campaigns LLC,Atlas Influence Targeting,www.unearthcampaigns.com; www.atlasinfluence.com,https://www.unearthcampaigns.com/privacy-policy/#ca,No
+1034,"Demandbase, Inc.",,www.demandbase.com,https://www.demandbase.com/privacy-center.html?ketch_preferences_tab=rightsTab,No
+1035,Melissa Data Corporation,Melissa,www.melissa.com,https://www.melissa.com/privacy; https://www.melissa.com/california-privacy-notice,No
+1036,"Censia, Inc.",Censia,www.censia.com,www.censia.com,No
+1037,adsquare GmbH,,www.adsquare.com,https://adsquare.com/,Yes
+1038,"Sovrn, Inc.",,https://www.sovrn.com,https://www.sovrn.com/privacy-policy/policy-center/; https://privacy.sovrn.com/opt-out,No
+1039,Modigie Inc,Modigie,www.modigie.com,https://modigie.com/privacy-policy/,No
+1040,REAL INTENT INC,,https://realintent.co,https://www.realintent.co/privacy-policy; https://www.realintent.co/do-not-sell,No
+1041,Precisely Software Incorporated,Precisely,www.precisely.com; www.cloud.precisely.com; www.cloudnative.precisely.com; www.data.precisely.com; www.developer.precisely.com; www.geotax.com; www.mapinfomarketplace.precisely.com; www.portal.spectrum.precisely.com,https://www.precisely.com/legal/california-notice-at-collection-and-privacy-notice,Yes
+1042,Nuwber Inc,,nuwber.com,https://nuwber.com/policy,No
+1043,Explorium Inc.,Explorium,www.explorium.ai,https://www.explorium.ai/do-not-sell-my-personal-info/; https://www.explorium.ai/privacy-policy/,No
+1044,"Samba TV, Inc.",,https://www.samba.tv,https://www.samba.tv/users/privacy-policy?lang=en; https://www.samba.tv/users/your-privacy-handbook,No
+1045,"Juicebox App, Inc.",,https://juicebox.ai,https://juicebox.ai/,No
+1046,"Azira, LLC",Azira. LLC,www.azira.com,https://azira.com/privacy-policy,Yes
+1047,L.S Mobile Apps Holdings LTD,,www.lsmapps.com,https://www.lsmapps.com/ccpa,No
+1048,Cision,Cision,https://www.cision.com,https://portals.dporganizer.com/fa778b0e-817f-4c96-b13d-e2b614470033,No
+1049,Crimson Hexagon,Brandwatch,www.brandwatch.com,https://portals.dporganizer.com/fa778b0e-817f-4c96-b13d-e2b614470033,No
+1050,A Direct Marketing Inc,Bookyourdata,https://www.bookyourdata.com,https://www.bookyourdata.com,No
+1051,VentiveIQ LLC,,ventiveiq.com,https://ventiveiq.com,No
+1052,"Lusha Systems, Inc",Lusha,www.lusha.com,https://www.lusha.com/legal/privacy-notice/,No
+1053,AnalyticsIQ Inc,,analytics-iq.com,https://analytics-iq.com/privacy-policy/,No
+1054,"TripleLift, Inc.","TripleLift, Inc.",triplelift.com,https://triplelift.com/user-rights-policy-and-opt-out/,Yes
+1055,"ACH, Address Clearing House",,achcoop.com,https://www.achcoop.com/,No
+1056,"M1 Data & Analytics, LLC",,m1-data.com,https://m1-data.com/unsubscribe/,Yes
+1057,Alliant Cooperative Data Solutions LLC,,alliantinsight.com,https://alliantinsight.com/alliant-privacy-policy/,No
+1058,Definitive Healthcare LLC,NA,https://www.definitivehc.com,https://www.definitivehc.com/privacy-center,No
+1059,"Data Partners, Inc.",DataPartners,www.datapartners.com,https://datapartners.com/donotsellmyinformation/,No
+1060,Statara Solutions LLC,,https://statara.com,https://statara.com/privacy/,No
+1061,TargetSmart Communications LLC,,https://targetsmart.com,https://privacy.targetsmart.com/,No
+1062,"Focus USA, Inc.",Focus USA,focus-usa.com,https://www.focus-usa.com/your-privacy-choices/,No
+1063,"upcell, LLC",upcell,www.upcell.io,https://www.upcell.io/data-claim,No
+1064,"LeadIQ, Inc",,leadiq.com,https://leadiq.com/privacy-center,No
+1065,"6sense Insights, Inc.",,https://6sense.com,https://6sense.com/privacy-policy/; https://6sense.com/privacy-center/,No
+1066,Magnite Inc,,www.magnite.com,https://www.magnite.com/legal/user-choice-portal/; https://www.magnite.com/legal/advertising-platform-privacy-policy/,Yes
+1067,Catalina Marketing Corporation,Catalina Marketing,www.catalina.com,www.catalina.com,Yes
+1068,"Simio Cloud, LLC",,www.simiocloud.com,https://simiocloud.com/simiocloud-products-services-privacy-policy/,No
+1069,"Collective Data Solutions, LLC",,collectivedata.io,collectivedata.io,Yes
+1070,DecisionLinks LLC,DecisionLinks,www.decisionlinks.com,https://www.decisionlinks.com/legal-pages/your-privacy-choices; https://www.decisionlinks.com/legal-pages/privacy-policy,No
+1071,"Clearview AI, Inc.",,https://www.clearview.ai,https://www.clearview.ai/privacy-and-requests,No
+1072,"Seamless Contacts, Inc.",Seamless,https://www.seamless.ai,https://preferences.seamless.ai/,No
+1073,"Quad Graphics, Inc.",Quad; Rise,www.quad.com,https://www.quad.com/legal/privacy-policy,No
+1074,"HubSpot, Inc.",,https://www.hubspot.com; https://clearbit.com,https://legal.hubspot.com/privacy-policy; https://clearbit.com/privacy-policy,No
+1075,Pacific East Research Inc,PacificEast Research,www.pacificeast.com,www.pacificeast.com,No
+1076,Carry Technologies Inc.,Hightouch,hightouch.com,preferences.hightouch.com; https://hightouch.com/privacy-policy,No
+1077,"LightBox Parent, L.P.","LightBox Parent, L.P.",lightboxre.com,https://www.lightboxre.com/privacy-policy/; https://my.datasubject.com/16BXQXSvkBnuN4W2w/51306;,No
+1078,Datonics LLC,,https://www.datonics.com,https://datonics.com/,No
+1079,"Crunchbase, Inc.",Crunchbase,crunchbase.com,https://about.crunchbase.com/terms-of-service/privacy-policy,No
+1080,"MaxMind, Inc.",MaxMind,https://www.maxmind.com,https://www.maxmind.com/en/privacy-policy,No
+1081,"MULTIMEDIA LISTS, INC.","MULTIMEDIA LISTS, INC.",www.multimedialists.com,www.multimedialists.com,No
+1082,"Vertical Int, Inc.",Enrich Layer,www.enrichlayer.com,https://enrichlayer.com/privacy-policy,No
+1083,ContactOut Limited,,https://contactout.com,https://contactout.com/privacy_data_subjects,No
+1084,ProspectBase UK Limited,,www.prospectbase.com,https://www.prospectbase.com; https://www.prospectbase.com/ccpa,No
+1085,"TechTarget, Inc",Informa TechTarget,www.informatechtarget.com; https://www.techtarget.com,https://techtarget.zendesk.com/hc/en-us/requests/new?ticket_form_id=360004852434,No
+1086,"Anteriad, LLC","Anteriad, LLC",www.anteriad.com,https://anteriad.com/; https://anteriad.com/privacy-portal,No
+1087,iWave Information Systems,Kindsight,https://www.kindsight.io,https://kindsight.io/privacy-policy/#iwave; https://go.kindsight.io/privacy-opt-out,No
+1088,"Zenleads, Inc.",Apollo.io,https://www.apollo.io,https://www.apollo.io/; https://www.apollo.io/privacy-policy,No
+1089,"LiveRamp Holdings, Inc.",,www.liveramp.com,www.liveramp.com,No
+1090,Tagis Inc,Amplemarket,amplemarket.com,https://portal.usepylon.com/amplemarket/forms/privacy-request-form; https://www.amplemarket.com/legal/data-broker-privacy-notice,No
+1091,"Yobi Ventures, Inc.",Yobi AI,www.yobi.ai,https://www.yobi.ai/opt-out,No
+1092,Revenue Roll Inc.,Tie,meettie.com,meettie.com,Yes
+1093,The Segerdahl LLC,SG360,www.sg360.com,https://sg360.com/do-not-sell-my-info/,No
+1094,"Experian Information Solutions, Inc",,https://www.experian.com,https://www.experian.com/privacy/us-consumer-data-privacy-policy; https://consumerprivacy.experian.com,No
+1095,"Outlogic, LLC",,outlogic.io,https://outlogic.io/opt-out-form/; https://outlogic.io/privacy-policy/,Yes
+1096,"Altair Data Resources, Inc",,https://www.altairdata.com,https://www.altairdata.com/consumer-info,No
+1097,"Matchbook Data, LLC",,https://www.matchbookdata.com,https://www.matchbookdata.com/privacy-policy/; https://www.matchbookdata.com/your-privacy-choices/,Yes
+1098,HealthLink Dimensions,HealthLink Dimensions,healthlinkdimensions.com,https://healthlinkdimensions.com/consumerprivacyrights,No
+1099,Online Media Group Inc.,MixRank,www.omginc.xyz; www.mixrank.com,www.omginc.xyz,No
+1100,Predactiv,ShareThis,www.predactiv.com,www.predactiv.cm; www.sharethis.com,No
+1101,"BDO GCI, LLC",,https://www.bdo.com,www.bdo.com,No
+1102,"Altrata, Inc.",,www.altrata.com,https://altrata.com/privacy-policy,No
+1103,Mobile Technology Corporation,OnSpot Data,www.onspotdata.com,https://www.onspotdata.com/privacy-policy/,Yes
+1104,Anchor Computer Inc.,,https://www.anchorcomputer.com,https://www.anchorcomputer.com/privacy-policy/,No
+1105,"Stirista, LLC",Stirista; 123Push; LBDigital; Media Source Solutions; Customer Portfolios; Portfolio Solutions; Ameribase Digital; Lighthouse Lists; Andrews Wharton; Adstir; List Builder 360; List Connection; Magnetik,www.stirista.com; www.lbdigitaldata.com; www.mediasourcesolutions.com; ameribase.com; www.lighthouselist.com; www.andrewswharton.com; www.listconnection.net; www.magnetik.com,https://www.stirista.com/privacy-policy/; https://unsubscribe.stirista.com/,No
+1106,illumin Inc.,illumin Inc.,http://www.illumin.com,https://illumin.com/legalcenter/; https://illumin.com/opt-out.html,No
+1107,"PossibleNOW, Inc.",,possiblenow.com,https://www.possiblenow.com/privacy-statement-california; https://www.possiblenow.com/privacy-statement,No
+1108,"FourthWall Media, Inc.",FourthWall,www.fourthwall.tv,https://www.fourthwall.tv/privacy-fourthwall; https://www.fourthwall.tv/donotsellorshare-fourthwall,Yes
+1109,"First Direct, Inc.",First Direct; National List Services; FirstDirect360,firstdirectmarketing.com; nationallistcounts.com,https://compliance.firstdirectmarketing.com/,No
+1110,Optable Technologies US Inc.,Optable,www.optable.co,https://terms.optable.co/privacy/privacy-policies/products-and-services,No
+1111,"SheerID, Inc.",SheerID,https://www.sheerid.com,https://www.sheerid.com/global-privacy-policy/; https://www.sheerid.com/cookie-policy/,No
+1112,West Publishing Corp,,https://www.thomsonreuters.com,https://www.thomsonreuters.com/en/privacy-statement,No
+1113,"NextRoll, Inc.",NextRoll Inc,www.nextroll.com,www.nextroll.com/privacy,No
+1114,"Health Union, LLC",,health-union.com,https://privacyportal.onetrust.com/webform/c402d2db-7536-4212-a23d-ed4a33c1b3b2/e3aec736-7c0a-4313-a3e7-132ff601397a; https://health-union.com/privacy-choices/; https://health-union.com/privacy-notice/; https://health-union.com/consumer-health-notice/,No
+1115,Neptune Ops LLC,,https://neptuneops.com,https://neptuneaii.com/legal/privacy-policy,No
+1117,StackAdapt Inc.,StackAdapt,stackadapt.com,stackadapt.com,Yes
+1118,Semasio GmbH,Semasio,www.semasio.com,https://www.semasio.com/legal/semasio-privacy-policy,No
+1119,"Bridg, a division of Cardlytics, Inc.",,www.bridg.com,https://www.bridg.com/privacy-policy,No
+1120,GETEMAILS LLC,RETENTION.COM; RB2B,www.retention.com; www.rb2b.com,www.retention.com; www.rb2b.com,No
+1121,US Data Corporation,,www.usdatacorporation.com,https://www.usdatacorporation.com/do-not-sell-my-info/?utm_source=google_ads&utm_medium=ppc&utm_term=us&gclid=undefined; https://www.usdatacorporation.com/opt-out?utm_source=google_ads&utm_medium=ppc&utm_term=us&gclid=undefined,No
+1122,"Madhive, Inc.",Madhive,https://www.madhive.com,https://www.madhive.com/legal/privacy-policy,Yes
+1123,"Endgame Labs, Inc.",Endgame,endgame.io,https://docs.endgame.io/trust/privacy,No
+1124,Fraiser LLC,,fraiser.org,fraiser.org,No
+1125,VRTCAL Markets Inc.,,www.vrtcal.com,https://www.vrtcal.com/docs/PrivacyPolicy-Advertising.pdf; https://www.vrtcal.com/docs/PrivacyPolicy-Corporate.pdf,Yes
+1126,"Aristotle International, Inc.",,www.aristotle.com,https://www.aristotle.com/privacy/addendum-for-california-residents/,No
+1127,Merkle Inc.,,Merkle.com,https://www.merkle.com/en/privacy-policy.html,No
+1128,"ZS Associates, Inc.",,www.zs.com,www.zs.com,No
+1129,"Foursquare Labs, Inc.",,https://foursquare.com,https://foursquare.com,Yes
+1130,"Blue Hill Marketing Solutions, Inc",LiftEngine,www.liftbasedata.com; www.liftengine.com; www.launchpadltv.com,https://www.liftbasedata.com/request-to-know/,No
+1131,"HireTeamMate, Inc.",hireEZ,https://www.hireez.com,https://app.hireez.com/ownyourdata,No
+1132,ModFx Labs Pvt Ltd,ModFx Labs,www.modfxlabs.com,https://modfxlabs.com/privacy,Yes
+1133,"Foo Monk, LLC",Instantly.ai,instantly.ai,https://app.instantly.ai/privacy/info; https://instantly.ai/privacy,No
+1134,"Guidestar Direct, Corp.",Carney Direct Marketing,www.carneydirect.com,https://www.carneydirect.com/privacy-policy/,No
+1135,The Alesco Group LLC,Alesco Data LLC; Response Solutions LLC; Statlistics Resource Group LLC,www.alescodata.com,www.alescodata.com,No
+1136,"Forager.ai, LLC",,forager.ai,https://app.forager.ai/privacy; https://www.forager.ai/privacy,No
+1137,"ZoomInfo Technologies, LLC",ZoomInfo,www.zoominfo.com,https://www.zoominfo.com/trust-center/your-privacy,No
+1138,"xAd, Inc.",GroundTruth,www.groundtruth.com,https://www.groundtruth.com/privacy-policy/,Yes
+1139,PitchBook Data Inc,,www.pitchbook.com,https://pitchbook.com/privacy-policy,No
+1140,"Allant Group, LLC","Allant Group, LLC",https://allantgroup.com,https://allantgroup.com/privacy-policy,No
+1141,"Baron App, Inc.",,candl.app; cameo.com,https://legal.cameo.com/privacypolicy,No
+1142,"Consumer Canvas, LLC",No,www.consumercanvas.net,https://www.consumercanvas.net/privacy/,No
+1143,Deloitte Consulting LLP,,www.deloitte.com; https://healthprism.ai; https://peopleprism.ai; https://giveprism.ai,https://datasubject.deloitte.com/,No
+1144,Deloitte Financial Advisory Services LLP,,www.deloitte.com,https://datasubject.deloitte.com,No
+1145,Redmob LLC,Redmob,www.redmob.io,https://redmob.io/,No
+1147,Intent IQ LLC,,www.intentiq.com,https://www.intentiq.com/opt-out/; https://www.intentiq.com/technology-privacy-policy/,Yes
+1148,"Ray CDP, Inc.","Ray Insights, Inc.",www.rayinsights.com; www.raycdp.com,www.rayinsights.com,No
+1149,"Blackbaud, Inc",,https://www.blackbaud.com,https://www.blackbaud.com/; https://www.blackbaud.com/company/data-subject-rights-request,No
+1150,Site Impact LLC,,www.siteimpact.com,https://www.siteimpact.com/privacypolicy.php,No
+1151,Speedeon Data LLC,"Speedeon Data, LLC",https://speedeondata.com,www.speedeondata.com,No
+1152,SpyCloud Inc.,,www.spycloud.com,https://spycloud.com/legal/privacy-policy/; https://spycloud.com/legal/dsar/,Yes
+1153,LeadPost LLC,,https://leadpost.com,https://leadpost.com/privacy-policy/,No
+1154,Lead Intelligence Inc.,InfutorData,https://infutor.com,https://infutor.com/privacy-center/,No
+1155,"Meltwater News US, Inc.",,www.meltwater.com,meltwater.com/privacy,No
+1156,"Pipl, Inc.",,https://pipl.com,https://pipl.com,No
+1157,"ROR Partners, LLC",ROR Partners,rorpartners.com,https://rorpartners.com/privacy-policy,No
+1158,BH Marketing Group LLC,Us marketing Group,https://usmarketinggrp.com,https://usmarketinggrp.com/privacy-policy,No
+1159,"Truthed, Inc",,https://www.truthed.com,https://www.truthed.com/optout,No
+1160,"Share Local Media, Inc.",,https://www.sharelocalmedia.com,https://www.sharelocalmedia.com/privacy-policy,No
+1161,"Apollo Interactive, LLC",Mortgage Rates Pro; Online Mortgage Loans; Best Auto Insurance; BlueSky Coverage; National Auto Quotes; National Home Quotes; Final Expense Quotes; Great Life Insurance; Life Insurance Pro; Affordable Health Quotes; Affordable Health Insurance; Health Insurance Online; Health Plans of America; Medicare Coverage Finder; Medicare Info; Medicare Providers,apollointeractive.com; http://mortgageratespro.com; http://online-mortgage-loans.com; http://final-expense-quotes.com; http://greatlifeinsurancegroup.com; http://lifeinsurancepro.org; http://nationalhomequotes.com; http://bestautoinsurance.com; http://blueskycoverage.com; http://nationalautoquotes.com; http://affordablehealthquotesforyou.com; http://online-health-insurance.com; http://healthplansamerica.org; http://medicarecoveragefinder.com; http://medicareinfo.org; http://medicare-providers.net; http://direct-mortgage-quotes.com; http://insuranceplanmarket.com; http://petinsurancemarket.com; http://autopolicymarket.com; http://healthplanmarket.com; http://yourpolicyguide.com; http://medicaremarket.com; http://medicareplan.net,https://www.apollointeractive.com/privacy-policy.php,No
+1162,"33Across, Inc.",,www.33across.com,www.33across.com,No
+1163,"Addapptation, Inc.",Propensity,https://www.propensity.com,https://www.propensity.com/,No
+1164,Resonate,,www.resonate.com,https://www.resonate.com/privacy-policy/,No
+1165,RELX Inc.,LexisNexis,www.lexisnexis.com,https://www.lexisnexis.com/global/privacy/en/privacy-center-us.page,No
+1166,"Predictive Pop, Inc.",Audigent,https://www.audigent.com,https://audigent.com/privacy-center,No
+1167,Data Decisions Group,Data Decisions Group,www.datadecisionsgroup.com,https://datadecisionsgroup.com/privacy-policy/,No
+1168,"PlaceIQ, Inc.",PlaceIQ; PIQ,www.precisely.com,https://www.precisely.com/legal/placeiq-california-notice-at-collection-and-privacy-notice,Yes
+1169,"Live Data Technologies, Inc.",,livedatatechnologies.com,https://www.livedatatechnologies.com/opt-out,No
+1170,"Whitepages, Inc",,https://www.whitepages.com,https://www.whitepages.com/privacy; https://www.whitepages.com/privacy/consumer-rights,No
+1171,Informa Group Limited,,https://www.informa.com,https://privacy.informa.com/policies/en/,No
+1172,"Bombora, Inc.",,www.Bombora.com,https://www.bombora.com,No
+1173,WINR Data Pty Ltd,WINR Data,https://www.winrdata.com,https://www.winrdata.com/privacy-policy-us/,No
+1174,Hivestack Technologies Inc.,Perion,www.perion.com,www.perion.com,Yes
+1175,Acxiom LLC,,www.acxiom.com,www.acxiom.com/privacy,Yes
+1176,CTAM LeadShare Corp.,,www.smartmove.us,https://www.smartmove.us/company/privacy; https://www.smartmove.us/company/california-privacy,No
+1177,"DTN, LLC",,www.dtn.com,www.dtn.com,Yes
+1178,RocketReach LLC,,https://rocketreach.co,https://rocketreach.co/privacy,No
+1179,Digital Viking Media Inc,Digital Viking Media Inc,www.digitalvikingmedia.com,https://www.digitalvikingmedia.com/privacy-policy,Yes
+1180,"Peoplefinders, LLC",FindANeighborhood; StudorDud.com,peoplefinders.com; findaneighborhood.com; studordud.com,https://www.peoplefinders.com/about/privacy; https://www.peoplefinders.com/notice-at-collection; https://www.findaneighborhood.com/privacy-policy; https://www.findaneighborhood.com/notice-at-collection,No
+1181,"i360, LLC",,https://www.i-360.com,https://www.i-360.com/ccpa,No
+1182,"National Opinion Institute, LLC",,https://nationalopinioninstitute.com,https://nationalopinioninstitute.com/ca-privacy,No
+1183,"Rushmore Labs, LLC",Censai Analytics,https://rushmorelabs.com; https://www.censaianalytics.com,https://rushmorelabs.com/california-privacy-notice; https://www.censaianalytics.com/ccpa,No
+1184,Ripple Effect Strategies,,ripple-fx.com; ripple-roi.com,https://www.ripple-roi.com/privacy-policy,No
+1185,"RealSource, Inc",,www.realsourcedata.com,https://www.realsourcedata.com/privacy-policy; https://www.realsourcedata.com/do-not-sell-my-personal-information,No
+1186,Connatix Native Exchange Inc.,,www.jwx.com,www.jwx.com; www.connatix.com,No
+1187,RampedUp,RampedUp,rampedup.io,https://basic.rampedup.io/app/donotsell,No
+1188,"Webbula, LLC",,www.webbula.com,https://webbula.com/privacy-center/,No
+1189,Salutary Data LLC.,,https://salutarydata.com,https://salutarydata.com,No
+1190,"Slashdot Media, LLC",Slashdot Media; Sourceforge; VoipReview; Slashdot; Linux Journal; My Rate Plan; Wirefly,www.slashdotmedia.com; www.sourceforge.net; www.slashdot.org; www.voipreview.org; www.linuxjournal.com; www.myrateplan.com; Wirefly.com,https://slashdotmedia.com/privacy-statement/,No
+1191,Ocean Global Inc,Ocean Global Inc,ocean.io,https://www.ocean.io/privacy,No
+1192,Similarweb Ltd.,,www.similarweb.com,https://similarweb.com/,No
+1193,"The Data Group, LLC",,thedatagroup.com,https://thedatagroup.com/california-consumer-privacy-act/,No
+1194,"Hunter Web Services, Inc",,hunter.io,https://hunter.io/dashboard,No
+1195,Clickagy LLC,Clickagy,Clickagy.com,https://www.clickagy.com/privacy-center/,No
+1196,Gigabite Inc,Boam AI,https://boam.ai,https://boam.ai/,No
+1197,"Civis Analytics, Inc.",,www.civisanalytics.com,https://www.civisanalytics.com/legal-pages/supplemental-privacy-notice,No
+1198,"Marriott International, Inc.",,marriott.com,https://www.marriott.com/about/privacy.mi,Yes
+1199,"Fideo Intelligence, Inc.",,www.fideo.ai,https://app.fideo.ai/your-privacy-choices,No
+1200,Datanyze LLC,Datanyze,www.datanyze.com,https://www.datanyze.com/privacy-center,No
+1201,"Austin Consolidated Holdings, Inc.",,https://www.equifax.com,https://www.equifax.com/personal/my-privacy/,No
+1202,Fourleaf LLC,,www.fourleafdata.com,https://www.fourleafdata.com/,No
+1204,"CB Information Services, Inc.",CB Insights,www.cbinsights.com,www.cbinsights.com/privacy-policy,No
+1205,"Subgraph, Inc",,https://subgraph.tech,https://subgraph.tech/privacy-rights,No
+1206,"Property Reach, L.P.",LeadSherpa,propertyreach.com; leadsherpa.com,https://www.propertyreach.com/privacy; https://www.propertyreach.com/notice-at-collection,No
+1207,Evorra Ltd,,www.evorra.com,https://evorra.com/privacy-data-policies/product-privacy-policy/,No
+1208,Black Pearl Group Limited,,https://blackpearl.com,https://www.blackpearl.com/your-privacy-choices,No
+1209,Choreograph LLC,,https://www.choreograph.com,https://www.choreograph.com,Yes
+1210,Uplead LLC,,www.uplead.com,https://www.uplead.com/opt-out/,No
+1211,"Labels & Lists, Inc","L2, Inc",https://www.l2-data.com,https://www.l2-data.com/wp-content/uploads/2025/08/L2-Privacy-Notice-19Aug25v3.pdf,Yes
+1212,"Dice Career Solutions, Inc.",Dice.com,https://www.dice.com,https://www.dice.com/about/ccpa; https://www.dice.com/about/privacy-policy,No
+1213,Cognism,Cognism,www.cognism.com,www.cognism.com,No
+1214,UPS Capital Corporation,,upscapital.com; insureshield.com,upscapital.com; insureshield.com,No
+1215,"Lob.com, Inc.",,lob.com,https://www.lob.com/privacy,No
+1217,Blueprint Audiences,,https://blueprintaudiences.com,https://blueprintaudiences.com,No
+1218,"Infinite Media Concepts, Inc.",Mailinglists.com,mailinglists.com,https://mailinglists.com/about/privacy-policy,No
+1219,Minerva BI Inc,Minerva,www.minerva.io,https://preferences.minerva.io/,No
+1220,"Digital Media Solutions, LLC",,digitalmediasolutions.com,dmsunsub.io,No
+1221,"Project Affinity, Inc.",Affinity,affinity.co,https://www.affinity.co/legal/privacy-policy,No
+1222,"Wiland, Inc.",,www.wiland.com,https://wiland.com/privacy-choices/,No
+1223,"Summit Resources, LLC",Client Command,clientcommand.com,https://clientcommand.com/client-command-privacy-notice/,No
+1224,"DSPolitical, LLC",,https://www.dspolitical.com,https://www.dspolitical.com/privacy-policy/,No
+1225,"Edvisors Network, Inc.",,www.edvisors.com,https://www.edvisors.com/your-privacy-choices/,No
+1226,Reklaim Ltd.,Reklaim,www.reklaimyours.com,https://www.reklaimyours.com/privacy-policy,No
+1227,"Windfall Data, Inc.",,www.windfall.com,https://www.windfall.com/your-privacy-choices,No
+1228,"DataDelivers, LLC",,datadelivers.com,datadelivers.com,Yes
+1229,Leadspace Inc,,https://www.leadspace.com,https://www.leadspace.com/do-not-sell-form,No
+1230,"USADATA, Inc",USADATA Inc,https://www.usadata.com,https://www.usadata.com/ccpa,No
+1231,Command Precision Inc.,Persistent.id,Persistent.id,https://persistent.id/privacy-policy,No
+1232,Kargo Global LLC,,https://www.kargo.com,https://kargo.com,No
+1233,MediaWallah Inc,,www.mediawallah.com,www.mediawallah.com,No
+1234,"TSG Holdco, LLC",,www.finthrive.com,www.finthrive.com,No
+1235,"Specialists Marketing Services, Inc.","Specialists Marketing Services, Inc.",www.sms-inc.com,https://sms-inc.com/privacy-notice/; https://sms-inc.com/do-not-sell-or-share-my-personal-information/; https://sms-inc.com/limit-my-sensitive-personal-information-ca/; https://sms-inc.com/personal-information-correct/; https://sms-inc.com/personal-information-shared/,No
+1236,"FinThrive Healthcare, Inc.",None,www.finthrive.com,https://finthrive.com/privacy-policy-overview,No
+1237,"Intermedia Ventures, LLC",StateRecords; CourtRecords,staterecords.org; courtrecords.us; californiacourtrecords.us,https://staterecords.org/optout; https://courtrecords.us/optout/; https://californiacourtrecords.us/optout/,No
+1238,"Exact Opco, LLC",Exact Customer,www.exactcustomer.com,www.exactcustomer.com,No
+1239,Adttribution Inc,Adttribution,www.adttribution.com,https://adttribution.com/privacy-policy.php,Yes
+1241,"TruthFinder, LLC",TruthFinder,www.truthfinder.com; www.courthousedirectory.us; www.getfullreport.com; www.unitedstatesbackgroundchecks.com; www.courtlocations.com; www.locaterecord.net; www.recordlocator.net; www.backgroundchecks.us,https://www.truthfinder.com/privacy-center/,No
+1242,"Intelius, LLC","Intelius, US Search, US Search Pro",www.intelius.com; www.ussearch.com; www.pro.ussearch.com; www.arrestrecordsearch.com; www.criminalrecords.com; www.peoplefinder.com; www.peoplefind.com; www.telephonenumberlookups.com; www.reversephonelookup.com; www.brbpub.com; www.callercomplaints.com; www.courtreference.com; www.easybackgroundchecks.com; www.freebackgroundchecksusa.com; www.onlinesearches.com; www.snoopstation.com; www.zabasearch.com; www.addresses.com; www.publicrecords.com; www.publicrecords.onlinesearches.com; www.peoplelookup.com; www.publicrecords360.com,www.intelius.com/privacy-center,No
+1243,Instant Checkmate LLC,Instant Checkmate,www.instantcheckmate.com; www.cellphonedirectory.com; www.cheaterslie.com; www.freepeople-search.com,www.instantcheckmate.com/privacy-center,No
+1244,J2 Global Canada Inc.,Campaigner; SMTP,https://www.campaigner.com; https://www.smtp.com,https://www.campaigner.com/legal/privacy-policy; https://www.smtp.com/policies/privacy-policy,No
+1245,"Enformion, LLC",Tracers.com; EnformionGO,enformion.com; tracers.com; go.enformion.com,https://www.enformion.com/privacy-policy/; https://go.enformion.com/privacy-policy/; https://www.tracers.com/privacy/,Yes
+1246,Sterling Data Company LLC,,sterling.ai,sterling.ai,No
+1247,Accurate Append Inc.,,www.accurateappend.com,https://accurateappend.com/privacy-policy/,No
+1248,"InMarket Media, LLC",InMarket,www.inmarket.com,preferences.inmarket.com; inmarket.com/privacy,Yes
+1249,"Clay Labs, Inc.",,clay.com,https://privacy.clay.com/policies,No
+1250,Globicom Inc,Records Finder Inc,https://recordsfinder.com; https://peoplepublicrecords.org,https://recordsfinder.com/optout/,No
+1251,Hunt Club Inc,Atlas,https://app.exploreatlas.io,https://www.huntclub.com/privacy,No
+1252,Realeflow LLC,,www.realeflow.com; www.leadflow.com,www.realeflow.com; www.leadflow.com,No
+1253,"Demand Science US, LLC",Demand Science,demandscience.com,https://demandscience.com/,No
+1254,Healthcare Inc,Healthcare.com,https://www.healthcare.com; https://www.pivothealth.com,https://www.healthcare.com/privacy-policy,Yes
+1255,StatSocial,StatSocial,statsocial.com,https://www.statsocial.com/privacy-policy,No
+1257,Attribits,,attribits.com,https://www.attribits.com/privacy-policy,No
+1258,Swoop.com Inc,,https://swoop.com,https://swoop.com/your-privacy-choices/,No
+1259,"Lightcast, LLC",Economic Modeling; Rhetorik,lightcast.io; rhetorik.com,https://privacyportal.onetrust.com/webform/0f61f895-d08d-410f-b96d-ecfd34fd42e3/8d4dfe0d-998d-4c1d-ab6d-4357670fa8e9,No
+1260,Adstra LLC,,www.adstradata.com,https://www.adstradata.com/privacy-policy/,No
+1261,"Accudata Integrated Marketing, LLC",,https://www.acculeads.com; https://deepsync.com,https://deepsync.com/accudata/,No
+1262,"Effyis, Inc.",Socialgist; Boardreader,www.socialgist.ai,https://www.socialgist.ai/privacy-and-terms,No
+1263,"Sports Innovation Lab, inc.",,https://www.sportsilab.com,https://www.sportsilab.com/privacy-choices,No
+1264,Helix Campaigns LLC,,helixcampaigns.com,https://www.helixcampaigns.com/privacy,No
+1265,"Task Genie, Inc.",Datalane,datalane.com,www.datalane.com,No
+1266,IQVIA Digital Inc.,,https://www.iqviadigital.com; https://www.iqvia.com,https://privacyportal.onetrust.com/webform/07e8dc4d-6686-403e-9b11-39fe7347d2f4/2f999bd2-c826-498c-a504-894eaf543b6f,No
+1267,"Buxton Company, LLC",,www.buxtonco.com,https://www.buxtonco.com/privacy,Yes
+1268,Quadrant Global Pte. Ltd.,,https://www.quadrant.io,https://www.quadrant.io/manage-my-data; https://www.quadrant.io/do-not-sell; https://www.quadrant.io/limit-data-privacy-request,Yes
+1269,Datamentors LLC,PGM Solutions; Porch Group Media,www.porchgroupmedia.com,www.porchgroupmedia.com,No
+1270,"Circana, LLC",,https://www.circana.com,https://www.circana.com/the-circana-group-global-privacy-policy-and-notice,No
+1271,SEMANTIQ INC,,https://semantiqhealth.com,https://semantiqhealth.com/privacy-policy,No
+1272,DealerX Partners LLC,,https://www.dealerx.com,https://dealerx.com/privacy-options/,No
+1273,MarketOps LLC,,https://www.marketops.com,https://marketops.com/privacy-options/,No
+1274,"NFocus Consulting, Inc.",NFocus,www.n-focus.com,https://www.n-focus.com/privacy-policy/,Yes
+1276,"M&R Strategic Services, Inc.",M+R,www.mrss.com,https://www.mrss.com; https://www.mrss.com/privacy-policy,No
+1277,LiveIntent,,www.liveintent.com,https://www.liveintent.com/privacy-policy/,Yes
+1278,LeadCrunch,GetRev,getrev.ai,getrev.ai; getrev.ai/privacy-policy; getrev.ai/privacy-request,No
+1279,"Marketing Architects, Inc.",,https://www.marketingarchitects.com,https://www.marketingarchitects.com/privacy-policy-ProductAndService,No
+1280,"Dataline, Inc.",,www.datalinedata.com,https://datalinedata.com/privacy-portal/,No
+1281,"Semcasting, Inc.",,www.semcasting.com,https://privacychoice.com/,Yes
+1283,"Faraday, Inc.",,faraday.ai,https://faraday.ai/privacy-options,No
+1284,JDM LIST SERVICES,JDM LIST SERVICES,www.jdmlistservices.com,https://jdmlistservices.com/privacy-policy,No
+1285,Exa Labs Inc.,Exa,exa.ai,exa.ai,No
+1286,"Findem, Inc.",,www.findem.ai,https://www.findem.ai/privacy-policy-platform; https://www.findem.ai/do-not-sell-or-share-my-personal-information,No
+1287,Online Advertising Network sp. z o.o.,OAN; Online Advertising Network,https://www.oan.pl; https://ai.oan.pl,https://oan.pl/do-not-sell-my-personal-info/,No
+1288,"Media.net Advertising FZ, LLC",,https://www.media.net,https://www.media.net/privacy-policy/,No
+1289,"Warmly, Inc.",,warmly.ai,https://www.warmly.ai/p/privacy-policy,No
+1290,Affinity Answers Corporation,,affinityanswers.com,https://www.affinityanswers.com/your-privacy-choices/,No
+1291,"Irys, Inc",,irys.us,https://irys.us/do-not-sell-ccpa,No
+1292,"Response America, Inc.",,ResponseAmerica.net,https://responseamerica.net/privacy_dec.html,No
+1293,Swordfish AI Inc,Swordfish AI,www.swordfish.ai,https://swordfish.ai/policy; https://swordfish.ai/policy-ccpa,No
+1294,Heartbeat.AI Inc,Heartbeat AI,www.heartbeat.ai,https://heartbeat.ai/policy; https://heartbeat.ai/policy-ccpa; https://heartbeat.ai/optout,No
+1295,Nexxen Inc,,nexxen.com,nexxen.com,No
+1296,Moody's Corporation,,www.moodys.com,https://www.moodys.com/web/en/us/legal/privacy-policy.html,No
+1297,FreeWheel Media Inc,,https://www.freewheel.com,www.freewheel.com,Yes
+1298,Beeswax,,https://www.beeswax.com,www.beeswax.com,Yes
+1299,Telesign Corporation,,www.telesign.com,www.telesign.com/privacy-requests,No
+1300,GrayHair Software LLC,,https://grayhairsoftware.com,https://grayhairsoftware.com/privacy-policy/,No
+1301,THE LINEA 1 MKT SL,,https://www.tl1mkt.com,Www.tl1mkt.com,No
+1302,"Fushia Media, LLC",,www.fushiamedia.com,https://www.fushiamedia.com/request-delete,No
+1304,Biointelli Corporation,Biointelli,www.biointelli.com,www.biointelli.com,No
+1305,"Complete Medical Lists, Inc.",,completemedicallists.com,https://www.completemedicallists.com/privacy.php; https://www.completemedicallists.com/ccpa.php,No
+1306,Nordic Data Resources AS,,www.nordicdataresources.com,https://www.nordicdataresources.com/netprivacypolicy; https://optout.nordicdataresources.net/,No
+1307,"ReallyGreatRate, Inc",RGR Marketing,www.rgrmarketing.com,https://www.rgrmarketing.com/,No
+1308,"Reveal Mobile, Inc.",,https://www.revealmobile.com,https://revealmobile.com/privacy/,Yes
+1309,Pludo Inc,Cashmere,cashmereai.com,cashmereai.com,No
+1310,Index Exchange Inc.,,https://www.indexexchange.com,https://www.indexexchange.com/privacy/exchange-platform-privacy-policy/; https://www.indexexchange.com/privacy/rights-exercising-rights/,Yes
+1311,"PropertyRadar, Inc.",,www.propertyradar.com,https://www.propertyradar.com/privacy-policy; https://privacyportal.onetrust.com/webform/c3eb779a-028a-4045-aefc-ac78be730689/6f6c2bef-b565-4753-adc6-95585d7a9486,Yes
+1312,Famous Birthdays LLC,,famousbirthdays.com; https://pro.famousbirthdays.com,https://www.famousbirthdays.com/privacy/,No
+1313,Audience Acuity LLC,Audience Acuity,audienceacuity.com,https://audienceacuity.com/,No
+1314,Redi-Data Inc,,www.redidata.com,https://www.redidata.com/privacy-policy/,No
+1315,"El Toro.com, LLC",,www.eltoro.com,https://eltoro.com/your-privacy-choices/; https://eltoro.com/privacy-policy/,Yes
+1316,Trans Union LLC,TransUnion,www.transunion.com,www.transunion.com,No
+1317,"DT Client Services, LLC",Data Trust,www.thedatatrust.com,https://thedatatrust.com/do-not-sell-my-personal-information/,No
+1318,Teads Inc,,https://www.teads.com,https://privacy-policy.teads.com,No
+1319,Teads Holding Co,,https://www.outbrain.com,https://www.outbrain.com/privacy/user-policy,No
+1320,"Wiza, Inc.",,www.wiza.com,www.wiza.co,No
+1321,"Komodo Health, Inc.","Komodo Health, Inc.",https://www.komodohealth.com,https://www.komodohealth.com/,No
+1322,"BeenVerified, LLC and its subsidiaries and affiliates",,https://www.beenverified.com; https://www.peoplelooker.com; https://www.numberguru.com; https://www.ownerly.com; https://www.neighborwho.com; https://www.peoplesmart.com; https://www.bumper.com; https://www.freephonetracer.com; https://www.emailfinder.com; https://www.moneybot5000.com; https://www.reversephone.com; https://www.wingmate.com; https://www.famfinder.com,https://www.beenverified.com/svc/optout/search/comprehensive_optouts,No
+1323,"RevOptimal, LLC",,revoptimal.com,https://revoptimal.com/privacy/,No
+1324,First Orion Corp,First Orion Corp,firstorion.com,www.firstorion.com,No
+1325,Rainbarrel USA LLC,,knowertech.com,https://www.rbarrel.com/opt-out,Yes
+1326,Wunderkind Corporation,Wunderkind,www.wunderkind.co,https://www.wunderkind.co/privacy/,No
+1327,"SBFE, LLC",,sbfe.org,https://www.sbfe.org/connect/ccpa,No
+1328,"Connected Investors, LLC",,www.connectedinvestors.com,https://connectedinvestors.com/privacy-policy; https://firstam.service-now.com/x_farf2_dp_request_ci_opt_out.do?sysparm_id=6d6e7e8edb3e3158665f182813961985,No
+1329,ASL Marketing,,https://deepsync.com,https://deepsync.com,No
+1330,General Motors LLC,,www.gm.com,https://www.gm.com/consumer-privacy,Yes
+1331,"Narvar, Inc",,https://corp.narvar.com,https://corp.narvar.com/legal/privacy-policy,No
+1332,Outward Media Inc.,Outward Media Inc.,https://outwardmedia.com,https://outwardmedia.com/privacypolicy,No
+1333,"Elevar, LLC",Chris Holbert,getelevar.com,getelevar.com,No
+1334,"BuyersRoad, Inc",Experience.com,experience.com,https://www.experience.com/privacy-notice,No
+1335,"Experian Marketing Solutions, LLC",,https://www.experian.com,https://consumerprivacy.experian.com; https://www.experian.com/privacy/us-consumer-data-privacy-policy,No
+1336,"Huge Legal Technology Company, Inc",Trust & Will,www.trustandwill.com,https://trustandwill.com/security/privacy-policy,No
+1337,RecruitBot,,www.recruitbot.com,https://recruitbot.com/ccpa/,No
+1338,Azerion US Inc.,,https://azerion.com,https://www.hybridtheory.com/privacy-notice/,Yes
+1339,"Path2Response, LLC","Path2Response, LLC",www.path2response.com,https://privacyportal-cdn.onetrust.com/dsarwebform/2de26f06-de6f-45a7-8e1d-7d1148a3f301/draft/7a5dc7d1-cc7e-43a8-9f24-702807deb65b.html,No
+1340,Tapad,,www.experian.com,https://tapad.com/global-privacy-notice,No
+1341,Datadesk Inc.,Datadesk,www.datadesk.io,https://datadesk.io/help/do-not-sell-my-personal-info,No
+1342,"Growing Libraries, LLC",,www.growinglibraries.com,www.growinglibraries.com,No
+1343,Institutional Shareholder Services Inc.,,https://www.issgovernance.com,https://www.issgovernance.com/privacy-legal/ccpa/,No
+1344,Catalist LLC,,http://catalist.us,catalist.us/privacy-policy,No
+1346,"Free Data Services, LLC",TruePeopleSearch.com,truepeoplesearch.com,https://www.truepeoplesearch.com/privacy; https://www.truepeoplesearch.com/notice-at-collection,No
+1347,"Family Tree Now, LLC",,familytreenow.com,https://www.familytreenow.com/privacy; https://www.familytreenow.com/notice-at-collection,No
+1348,"Belardi Ostroy, ALC, LLC",,belardiwong.com,https://belardiwong.com/,No
+1349,"Asset International, Inc.",,https://www.issmarketintelligence.com,https://www.issgovernance.com/privacy-legal/ccpa/,No
+1350,PubMatic Inc.,Yes,https://pubmatic.com,https://pubmatic.com/,Yes
+1351,"AtData, LLC",,https://atdata.com,https://www.atdata.com,No
+1352,ONAUDIENCE LTD,,www.onaudience.com,https://onaudience.com/do-not-sell-my-personal-info/,No
+1353,"TransUnion Risk and Alternative Data Solutions, Inc.",,www.transunion.com,www.transunion.com,No
+1354,"Taboola, Inc.",,www.taboola.com,https://www.taboola.com/,No
+1355,Virtual Marketing LLC,Fusion92,https://www.fusion92.com,https://www.fusion92.com/privacy-policy,Yes
+1356,"Buildertrend Solutions, Inc.",,https://buildertrend.com; https://toolbeltdata.com,https://buildertrend.com/privacy-notice/,No
+1357,Airlines Reporting Corporation,,arccorp.com,https://www2.arccorp.com/site-privacy-policy/,No
+1358,"Dstillery, Inc.",,dstillery.com,dstillery.com,No
+1359,"AdeptID, Inc.",,www.adept-id.com,https://www.adept-id.com/opt-out-preferences/,No
+1360,"ClearCompany, LLC",ClearCo,clearcompany.com,https://www.clearcompany.com/privacy-policy/,No
+1361,"Spokeo, Inc.",Spokeo.com; Freepeopledirectory.com; Thatsthem.com; Peoplewin.com; Anywho.com; Family.me,www.spokeo.com; www.freepeopledirectory.com; www.thatsthem.com; www.peoplewin.com; www.anywho.com; www.family.me,https://www.spokeo.com/privacy-policy; https://www.spokeo.com/privacy/control/all-categories,No
+1362,Roq.ad Inc.,,www.roq.ad,https://www.roq.ad/white-papers/#optout,No
+1363,"BDEX, LLC",,www.bdex.com,https://www.bdex.com/privacy-policy/,No
+1364,"Unacast, Inc.",Unacast,www.unacast.com,https://www.unacast.com/privacy-policy,Yes
+1365,"Datafy, LLC",,https://datafy.com,https://www.datafy.com/opt-out,Yes
+1366,"Mississippi Tornado Alley, LLC",CyberBackgroundChecks.com; AdvancedBackgroundChecks.com; FastBackgroundCheck.com; PeopleSearchNow.com; Phonebooks.com; SearchPeopleFree.com; SmartBackgroundChecks.com; USA-People-Search.com; USPhoneBook.com; FastPeopleSearch.com,AdvancedBackgroundChecks.com; CyberBackgroundChecks.com; FastBackgroundCheck.com; FastPeopleSearch.com; PeopleSearchNow.com; Phonebooks.com; SearchPeopleFree.com; SmartBackgroundChecks.com; USA-People-Search.com; USPhoneBook.com,https://www.advancedbackgroundchecks.com/privacy; https://www.cyberbackgroundchecks.com/privacy; https://www.fastbackgroundcheck.com/privacy; https://www.fastpeoplesearch.com/privacy; https://www.peoplesearchnow.com/privacy; https://www.phonebooks.com/privacy; https://www.searchpeoplefree.com/privacy; https://www.smartbackgroundchecks.com/privacy; https://www.usa-people-search.com/privacy,No
+1367,Versar Data Solutions Inc,"Versium Analytics, Inc.",www.versium.com; www.datafinder.com,https://versium.com/california-privacy-policy/,No
+1368,"NEXT WAVE MARKETING STRATEGIES, INC",agedleadstore.com,agedleadstore.com; nextwavemarketingstrategies.com,agedleadstore.com; nextwavemarketingstrategies.com,No
+1369,"Kloudend, Inc.",,ipapi.co,https://ipapi.co/donotsell/,No
+1370,"Interactive Data, LLC",,https://www.ididata.com,https://www.ididata.com/idis-privacy-statement/,No
+1371,PeoplefindersDaaS,PFD; PFDAAS,www.peoplefindersdaas.com,www.peoplefindersdaas.com,No
+1373,"Fetch Rewards, LLC",,https://fetch.com,https://fetch.com/privacy-policy.; https://preferences.fetch.com/,Yes
+1374,"OpenX Technologies, Inc.",,https://www.openx.com,https://www.openx.com/privacy-center/,No
+1375,Blis Global Ltd,,https://www.blis.com,https://www.blis.com,Yes
+1376,"Comscore, Inc",Comscore Inc,www.comscore.com,https://www.comscore.com/About/Privacy-Policy,No
+1377,"e.Republic, LLC",,erepublic.com; govtech.com; governing.com; marketing.governmentnavigator.com; insider.govtech.com,https://erepublic.my.salesforce-sites.com/PrivacyRequest/,No
+1378,"LionShare Marketing, Inc","LionShare Marketing, Inc",www.lionsharemarketing.com,www.lionsharemarketing.com,No
+1379,IXI Corporation,,equifax.com,https://www.equifax.com/personal/my-privacy/,No
+1380,"Knowledge Works, Inc.",PayNet,sbinsights.paynetonline.com,https://www.equifax.com/personal/my-privacy/,No
+1381,Equifax Workforce Solutions LLC,,www.theworknumber.com,https://www.equifax.com/personal/my-privacy/,No
+1382,"Venntel, Inc.",Venntel,www.venntel.com,https://www.venntel.com/privacy-policy,Yes
+1383,"ActivImpact, LLC",ActivImpact,activimpact.ai,https://activimpact.ai/privacy-policy,No
+1384,"Inmar-OIQ, LLC",,www.inmar.com,https://www.inmar.com/about/privacy-policy/owneriq,No
+1385,"Peoplewhiz, Inc",,https://www.peoplewhiz.com,https://www.peoplewhiz.com,No
+1386,"Postie, Inc",,https://postie.com,https://postie.com/your-privacy-choices/,No
+1387,Insightbridge LLC,,https://www.mylife.com,https://www.mylife.com,No
+1388,"iLeads.com, LLC",,www.iLeads.com,https://ileads.com/submitrequest/; https://ileads.com/company/privacy-policy/,No
+1389,"Plunge, LLC",Plunge Digital,www.plungedigital.com,www.plungedigital.com,No
+1390,J2 Martech Corp,"Full Contact, Blackbox, Alfred",https://www.fullcontact.com,https://platform.fullcontact.com/your-privacy-choices; https://www.fullcontact.com/privacy/privacy-policy/,No
+1391,"AWL Holdings, LLC",,allwebleads.com; insurancequotes.com; Usinsuranceonline.com; affordable-home-insurance.org; discount-car-insurance-rates.com; general-liability-insurance-rates.com; affordable-health-insurance-plans.org; affordable-life-insurance-rates.org,https://privacyportal-eu.onetrust.com/webform/031dc37f-2093-4055-9d04-22f83329fe9f/a4fb8ed6-8389-4a17-a3be-ca808c6b300e,No
+1392,"Trestle Solutions, Inc.",,trestleiq.com,https://trestleiq.com/privacy-policy/,No
+1393,"Spy Labs AdCo, LLC",Spydialer.com,spydialer.com,https://spydialer.com/privacy.aspx,No
+1394,"Datasys Group, Inc.",Datasys,datasys.com,https://datasys.com/privacy-policy,No
+1395,We Inform LLC,,www.weinform.org; www.truthrecord.org,www.weinform.org; www.truthrecord.org,No
+1396,The People Searchers LLC,,http://www.peoplesearcher.com; http://www.secretinfo.org,http://peopesearcher.cm; http://www.secretinfo.org,No
+1397,Infomatics LLC,,privatereports.com; mugshotlook.com; publicsearcher.com,privatereports.com; mugshotlook.com; publicsearcher.com,No
+1398,Truth Now LLC,,checksecrets.com; peoplesearchUSA.org; inmatesearcher.com; sealedrecords.net,checksecrets.com; peoplesearchUSA.org; inmatesearcher.com; sealedrecords.net,No
+1399,Private Records LLC,,https://www.privaterecords.net; peoplesearch123.com; backgroundcheckers.net; personsearchers.com,https://www.privaterecords.net; peoplesearch123.com; backgroundcheckers.net; personsearchers.com,No
+1400,"ExlService.com, LLC",not applicable,exlservice.com,www.exlservice.com/privacy-policy,No
+1401,"TrueData Solutions, Inc.",TrueData,https://www.truedata.co,https://www.truedata.co/wp-content/uploads/2026/01/TD-Privacy-Policy-effective-16-Jan-2026.pdf,No
+1402,"Place Exchange, Inc.",,https://www.placeexchange.com,https://www.placeexchange.com/privacy,Yes
+1403,Dresden Direct inc.,Dresden Direct inc.,http://dresdendirect.com,http://dresdendirect.com,No
+1405,BIGDBM,PublicNSA LLC dba BIGDBM,https://bigdbm.com; https://optout.bigdbm.com,https://optout.bigdbm.com/; https://bigdbm.com/privacy-policy/,No
+1406,Visual Visitor L.L.C.,,visualvisitor.com,https://www.visualvisitor.com/legal-agreements/,No
+1407,IDMAP Inc,,idmap.ai,https://idmap.ai/privacy-policy.html,Yes
+1408,TransUnion Digital LLC,,www.transunion.com,www.transunion.com,No
+1409,"TransUnion Interactive, Inc.",,www.transunion.com,www.transunion.com,No
+1410,"Commerce Signals, Inc.",,www.commercesignals.com,www.commercesignals.com,No
+1411,iovation Inc.,,www.transunion.com,www.transunion.com,No
+1412,"Drivers History Information Sales, LLC",,www.transunion.com,www.transunion.com,No
+1413,"Datalink Services, Inc",,www.transunion.com,www.transunion.com,No
+1414,"PostPilot, Inc.",,www.postpilot.com,https://www.postpilot.com/privacy-policy,No
+1415,Snovio Inc,,snov.io,https://snov.io/do-not-sell-my-personal-information; https://snov.io/privacy-policy,No
+1416,Criteo Corp.,,https://www.criteo.com,https://www.criteo.com/privacy/,No
+1417,Preqin Ltd,,www.preqin.com,www.preqin.com,No
+1418,"T-Mobile USA, Inc.",,https://www.t-mobile.com,https://www.t-mobile.com/advertising-solutions,Yes
+1419,Disco Technology Inc,,www.disconetwork.com,disconetwork.com,No
+1420,"Pop Acta Media, LLC",Pop Acta Media,www.popacta.com,https://popacta.com/privacy-policy/,No
+1421,"Innovative Database Solutions, Inc.",,www.idatabasesolutions.com,https://idatabasesolutions.com/personal-information-request-all-other-states/; https://idatabasesolutions.com/privacy/,No
+1422,Cybba Inc.,,https://cybba.com,https://cybba.com,Yes
+1423,"Revelio Labs, Inc.",,www.reveliolabs.com,https://www.reveliolabs.com/privacy/,No
+1424,Equifax Information Services LLC,,https://www.equifax.com,https://www.equifax.com/personal/my-privacy/,No
+1425,"Cross Pixel Media, Inc.",,crosspixel.net,https://privacy.crsspxl.com/; https://crosspixel.net/privacy-policy/,No
+1426,"WealthFeed, Inc.",,www.wealthfeed.com,www.wealthfeed.com,No
+1427,LexisNexis Risk Solutions FL Inc.,,https://risk.lexisnexis.com,https://risk.lexisnexis.com/state-privacy-act-notice; https://consumer.risk.lexisnexis.com/request#california,Yes
+1428,"Autodata Solutions, Inc.",,https://www.jdpower.com,https://www.jdpower.com/privacy/california,No
+1429,Decide Technologies Inc.,Decide,https://decide.co,https://decide.co/privacy,Yes
+1430,"Babel Street, Inc.",,https://www.babelstreet.com,https://www.babelstreet.com/privacy,Yes
+1431,"PaeDae, Inc.",,www.infillion.com,https://infillion.com/privacy-policy/,Yes
+1432,"VideoAmp, Inc.",,www.videoamp.com,www.videoamp.com,Yes
+1433,BB Direct Inc,BB Direct Inc,https://www.bbdirect.com,https://www.bbdirect.com/about/privacy-compliance.html,No
+1434,AlikeAudience Inc,AlikeAudience,alikeaudience.com,https://www.alikeaudience.com/,No
+1436,LoopMe Ltd,"LoopMe PurchaseLoop; LoopMe Intelligent Marketplace; LoopMe, Inc.",loopme.com,loopme.com,Yes
+1438,Sharethrough,,https://www.sharethrough.com,https://www.sharethrough.com/,Yes
+1439,Qualfon,Dialog Direct,www.qualfon.com,https://www.qualfon.com/privacy-policy/consumer-privacy-choices/,No
+1440,"GetVector, Inc.",Vector,vector.co,https://www.vector.co/opt-out,No
+1441,"Randall-Reilly, LLC",Fusable,fusable.com,https://fusable.com/legal/website-terms-and-privacy-notice/,No
+1442,Zeta Global,,www.zetaglobal.com,www.zetaglobal.com,Yes
+1443,VisitIQ LLC,,visitiq.io,https://visitiq.io/opt-out/,Yes
+1444,"Giant Partners, Inc.",,www.giantpartners.com; www.listgiant.com,www.giantpartners.com; www.listgiant.com,No
+1445,Complete Mailing Lists LLC,Complete Mailing Lists LLC,www.completemailinglists.com,https://completemailinglists.com/do-not-sell-my-information,No
+1448,Audience Mix LLC,AudienceMix,audiencemix.net,https://www.audiencemix.net/do-no-sell-or-share-my-personal-informat,Yes
+1450,Milestone Marketing Solutions,Milestone Marketing Solutions,www.milestonemarketingsolutions.com,https://www.milestonemarketingsolutions.com/privacy-policy,No
+1452,"DealerSocket, LLC (US)",,www.dealersocket.com,https://dealersocket.com/privacy-policy/,No
+1453,Affinity Solutions Inc.,,https://www.affinity.solutions,https://affinitysolutions-privacy.my.onetrust.com/webform/a564cfa1-53bf-4c10-bf95-cd907432d7e8/7e4e6bf3-6562-454e-8c73-6a7bd1f4b336,No
+1454,"Pen-Link, Ltd.",Penlink,www.penlink.com,https://www.penlink.com/privacy-policy/,Yes
+1455,NumLookup LLC.,,https://www.numlookup.com,https://www.numlookup.com/privacy-policy,No
+1456,"Electronic Voice Services, Inc.",,https://www.telephonelists.biz,https://www.telephonelists.biz/privacy-notice-for-residents-of-california; https://www.telephonelists.biz/privacy-policy-of-telephonelists-biz; https://www.evs7.com/docs/CPNI-PRIVACY-NOTICE-and-POLICY.pdf,No
+1457,Cadent LLC,,www.cadent.tv,www.cadent.tv,Yes
+1458,"Vendelux, Inc.",Vendelux,www.vendelux.com,https://vendelux.com/privacy-center/,No
+1459,"Round Sky, Inc.",,www.roundsky.com,https://www.roundsky.com/supplemental-privacy-notice/,No
+1460,EquiMine Inc.,BatchLeads,www.batchleads.io,www.batchleads.io,No
+1461,33 Mile Radius LLC,,www.33mileradius.com,www.33mileradius.com,No
+1462,"JMR Media Consulting, Inc.",JMR Media,https://www.jmr-media.com,https://jmr-media.com/privacy-notice,No
+1464,ID5 Technology Ltd,ID5,https://id5.io,https://id5.io,No
+1465,"Qurium Solutions, Inc.",Supplier.io,www.supplier.io,https://supplier.io/privacy-policy,No
+1466,"RelPro, Inc.",,https://www.relpro.com,https://relpro.com/privacy-policy,No
+1467,Source Path Digital,,sourcepathdigital.com,sourcepathdigital.com,No
+1468,eContext.ai LLC,Complementics,https://complementics.com,https://www.complementics.com/optout-donotsell,Yes
+1469,Bushwick Growbots LLC,,growbots.com,growbots.com,No
+1470,Tauxbe Data Inc.,,www.tauxbe.com; www.natcrim.com,https://www.tauxbe.com/privacy-policy,No
+1471,"Inbound Insight, LLC",Inbound Insight,inboundinsight.com,https://inboundinsight.com/ccpa; https://inboundinsight.com/privacy-policy,No
+1472,"MH Sub I, LLC",,www.internetbrands.com,www.internetbrands.com,No
+1473,"PulsePoint, Inc.",PulsePoint,www.pulsepoint.com,https://www.pulsepoint.com/legal/platform-privacy-policy,No
+1474,"Intentsify, LLC",,https://www.intentsify.io,https://intentsify.io/privacy-policy/consumer-data-privacy-policy/; https://app.intentsify.io/opt-out,No
+1475,"5x5 US, LLC",,https://5x5data.com,https://privacy.5x5data.com/5x5/opt-out; https://5x5data.com/privacy-policy/,Yes
+1476,Lead411 Corporation,Lead411 Corporation,lead411.com; growjo.com; quickenrich.io,https://www.lead411.com/your-privacy-choices/,No
+1477,Exact Match Marketing Inc,,exactmatchmarketing.com; app.exactmatchmarketing.com; exactmatch.io,https://exactmatchmarketing.com/privacy-policy,No
+1478,Blue Action Inc.,,blueaction.io,https://blueaction.io/do-not-sell/,No
+1480,"PMG Worldwide, LLC",,https://www.pmg.com,https://www.pmg.com,No
+1481,"Koddi, Inc",,http://www.koddi.com,https://koddi.com,No
+1482,"Strategic Data Intelligence, LLC",,strategicdataintelligence.com,www.strategicdataintelligence.com,No
+1483,"Leidos Digital Solutions, Inc.",,www.leidosiq.com,www.leidosiq.com,No
+1484,Rich Media LLC,,www.richmediallc.com,https://richmediallc.com/privacy-policy/; https://richmediallc.com/do-not-sell-my-personal-information/,No
+1486,"EverView HoldCo, Inc",EverTrue; DonorSearch,www.evertrue.com,https://www.evertrue.com/privacy-policy/; https://www.donorsearch.net/privacy-policy/,Yes
+1487,Innovation Brands Corp,Dojomojo,www.proxima.ai,www.proxima.ai,No
+1488,Clarivate,Clarivate,www.clarivate.com,https://privacyportal.onetrust.com/webform/7636e208-dda4-4218-8026-e1bc155873fc/draft/8651c266-68d4-43a8-b7ca-7bd8398843d6; https://privacyportal.onetrust.com/webform/7636e208-dda4-4218-8026-e1bc155873fc/draft/c3eedb35-4568-4772-87fb-4d8ae17ac233,No
+1489,Malvern Media Inc.,,www.malvernmedia.com,https://www.malvernmedia.com/privacy-policy,No
+1490,"Best Pick Reports, LLC",,www.bestpickreports.com,www.bestpickreports.com,No
+1491,"Home Contractors Review, LLC",Five Star Rated,www.fivestarrated.com,https://www.fivestarrated.com,No
+1492,Keyword Connects LLC,,keywordconnects.com,https://keywordconnects.com/,No
+1493,"Remodeling.com, LLC",,www.remodeling.com,https://remodeling.com,No
+1494,"Neustar Information Services, Inc.",,www.transunion.com,www.transunion.com,Yes
+1495,"TRUSTID, Inc.",,www.transunion.com,www.transunion.com,No
+1496,"MarketShare Partners, LLC",,www.transunion.com,www.transunion.com,No
+1497,"NEUSTAR IP INTELLIGENCE, INC.",,www.transunion.com,www.transunion.com,No
+1499,Subdirect LLC,360 Media Direct; bPerx; AdSmith; Subco; ClicknRead; WRSS,www360mediadirect.com,https://360-media-direct.privacy.saymine.io/360_Media_Direct,No
+1500,"Integrated Direct Marketing, LLC","IDM, LLC",idm.us.com,https://www.idm.us.com/do-not-sell-my-personal-information/,No
+1501,"Agile Education Marketing, LLC",,agile-ed.com,https://agile-ed.com/california-privacy-rights/; https://agile-ed.com/privacy-policy/,No
+1502,Disqus,Disqus,Disqus.com,www.Disqus.com,Yes
+1503,"MV Digital Group, LLC",CinqDI,www.cinqdi.com,https://www.cinqdi.com/privacy-policy/#section-rights,No
+1504,"Intalytics, Inc.",Kalibrate,Intalytics.com,https://kalibrate.com/data-subject-access-request-form/,No
+1505,"Chartboost, LLC",Chartboost; LoopMe,www.loopme.com,https://loopme.ai/chartboost/,No
+1506,"RevContent, LLC",,https://www.revcontent.com,https://www.revcontent.com/policy/privacy-policy#your-privacy-rights-and-choices; https://www.revcontent.com/legal/optout/,No
+1507,Dun and Bradstreet Inc.,Dun and Bradstreet Inc.,dnb.com,https://www.dnb.com/en-us/why-dnb/data-transparency.html; https://submit-irm.trustarc.eu/services/validation/ba81b98f-997d-4216-b4cc-d64cf261b082,No
+1508,Converge Marketing LLC,,https://www.convergemarketing.com,https://www.convergemarketing.com/privacy/,No
+1509,Adprime Media LLC,Adprime,https://www.adprime.com,https://www.adprime.com/privacy-policy,No
+1510,"Paramount Lists, Inc.",Paramount Direct Marketing,www.paramountdirectmarketing.com,https://www.paramountdirectmarketing.com/privacy-policy.php,No
+1511,Graze Social PBC,,www.graze.social,https://www.graze.social/privacy-policy,No
+1512,"Mobilewalla, Inc.",Mobilewalla,www.mobilewalla.com,https://www.mobilewalla.com/global-opt-out-request,Yes
+1513,"Great Lakes List, Inc.",Great Lakes List Management,www.greatlakeslists.com,https://greatlakeslists.com/privacy-policy,No
+1514,"Vi Technologies, Inc.",,vi.co,www.vi.co,Yes
+1515,AGR Marketing Solutions LLC,,www.agrmarketingsolutions.com,www.agrmarketingsolutions.com,No
+1516,KB Synergy Inc,KB Synergy,kbsynergy.com,https://kbsynergy.com/privacy-policy-ccpa-do-not-sell-my-information/#do-not-sell,No
+1517,Grassroots Analytics,,https://www.grassrootsanalytics.com,https://www.grassrootsanalytics.com/california-consumer-privacy-act-ccpa,No
+1518,ListKit LLC,,www.listkit.io,https://www.listkit.io/privacy; https://www.listkit.io/privacy-statement,No
+1519,Viant US LLC,Adelphic LLC; Viant Technology LLC,www.viantinc.com,www.viantinc.com,Yes
+1520,"eXelate, Inc.",Nielsen Marketing Cloud,www.nielsen.com,www.nielsen.com,No
+1522,Scalable Commerce LLC,"kidslivesafe.com, quickpublicrecords.com",kidslivesafe.com; quickpublicrecords.com,https://www.kidslivesafe.com/help-center/privacy; https://www.kidslivesafe.com/help-center/privacy-requests; https://www.quickpublicrecords.com/help-center/privacy; https://www.quickpublicrecords.com/help-center/privacy-requests,Yes
+1523,Convex Labs LLC,,www.convex.com,https://www.convex.com,No
+1524,"LizDev,Inc",,lizdev.com,https://lizdev.com/privacy-policy/,No
+1525,"ListsOnline.com, Inc.",Everleads; ListsOnline; Internet Directory Publishers; Stanford Direct,https://www.everleads.com,https://www.everleads.com/privacy,No
+1526,"NetWise Data, LLC",Dun and Bradstreet AB,https://www.netwisedata.com,https://www.netwisedata.com; https://www.dnb.com/en-us/why-dnb/data-transparency.html; https://submit-irm.trustarc.eu/services/validation/ba81b98f-997d-4216-b4cc-d64cf261b082,No
+1527,Eyeota Pte Ltd,,https://www.eyeota.com,https://www.eyeota.com/; https://www.eyeota.com/privacy-center; https://www.eyeota.com/how-to-opt-out; https://www.eyeota.com/data-subject-request-form,No
+1528,Dealfront Group GmbH,,https://www.leadfeeder.com,https://www.leadfeeder.com/privacy/privacy-notice/,No
+1529,Dealfront Finland Oy,,https://www.leadfeeder.com,https://www.leadfeeder.com/privacy/privacy-notice/,No
+1530,SciLeads Ltd,SciLeads Ltd,https://scileads.com,https://scileads.com/privacy-policy/,No
+1531,Anne Lewis Strategies LLC,MissionWired,www.missionwired.com,https://info.missionwired.com/coop-optout,No
+1532,"CHECKPEOPLE, LLC",,checkpeople.com,https://checkpeople.com/privacy-rights,Yes
+1533,"INFORMATION.COM, LLC",,information.com,https://information.com/privacy-rights/,Yes
+1534,"UNMASK, LLC",,unmask.com,https://unmask.com/privacy-rights/,Yes
+1535,"FREEPEOPLESEARCH.COM, LLC",,freepeoplesearch.com,https://freepeoplesearch.com/privacy-rights/,Yes
+1536,"USPeopleSearch.com, LLC",,uspeoplesearch.com,https://uspeoplesearch.com/privacy-rights/,Yes
+1537,"LearnMore, LLC",,learnmore.com,https://learnmore.com/privacy-rights/,Yes
+1539,DonorBureau LLC,DonorBureau,https://donorbureau.com,https://donorbureau.com/california-privacy-rights-for-california-residents-only/,No
+1540,Four Corner Media Corp,,https://fourcornerhome.com; https://jacksgutters.com; https://bennetandsons.com,https://fourcornerhome.com/data-privacy-form/; https://fourcornerhome.com/privacy-policy/,No
+1542,"Inmar Brand Solutions, Inc.",,inmar.com,https://www.inmar.com/about/privacy-policy,No
+1543,"Digital Safety Products, LLC","spyfly.com, publicrecordreports.com",spyfly.com; publicrecordreports.com,https://www.spyfly.com/help-center/privacy; https://www.spyfly.com/help-center/privacy-requests; https://www.publicrecordreports.com/help-center/privacy; https://www.publicrecordreports.com/help-center/privacy-requests,Yes
+1544,"Jun Group Productions, LLC",Verve for Advertisers,jungroup.com,jungroup.com,No
+1545,"PublicRecordCom, LLC",,publicrecord.com,https://publicrecord.com/privacy-rights/,Yes
+1546,"AdsWizz, Inc.",,www.adswizz.com,www.adswizz.com,No
+1548,"National Data Analytics, LLC",publicdatacheck.com,publicdatacheck.com,publicdatacheck.com,Yes
+1549,"iSpot.tv, Inc.",,www.ispot.tv,https://www.ispot.tv/privacy,Yes
+1551,"Information Data Resources, LLC",publicinfoservices.com,publicinfoservices.com,https://www.publicinfoservices.com/help-center/privacy; https://www.publicinfoservices.com/help-center/privacy-requests,Yes
+1552,"The Nielsen Company, LLC",Nielsen Marketing Cloud,www.nielsen.com,www.nielsen.com,No
+1553,"Civil Data Research, LLC",searchpublicrecords.com,searchpublicrecords.com,https://www.searchpublicrecords.com/help-center/privacy; https://www.searchpublicrecords.com/help-center/privacy-requests,Yes
+1554,"AdvisorTarget, LLC",FinSum,www.finsum.com,https://www.finsum.com/what-we-do/your-privacy-choices,No
+1556,Captify Technologies,,captifytechnologies.com,https://www.captifytechnologies.com/data-subject-rights-request/,No
+1557,"Veraset, LLC",,https://www.veraset.com,https://www.veraset.com/legal/do-not-sell-request#consumer-opt-out-do-not-sell-request,Yes
+1558,Date Detective Inc,Date Detective,https://www.date-detective.app; https://www.date-detective.com,https://www.date-detective.app/agreements/privacy-policy,No
+1561,Nachal Inc.,Liminal; iFish Digital; Lead Lure,www.getliminal.com,https://getliminal.com/privacypolicy; https://getliminal.com/ccpaprivacynotice,Yes
+1562,Connection Holdings,Solar Direct Marketing,connectionholdings.com,Connectionholdings.com,No
+1563,Astoria Company,Astoria Company,https://astoriacompany.com,https://astoriacompany.com,No
+1564,"DR Decision Resources, LLC",,https://clarivate.com,https://privacyportal.onetrust.com/webform/7636e208-dda4-4218-8026-e1bc155873fc/draft/c3eedb35-4568-4772-87fb-4d8ae17ac233; https://privacyportal.onetrust.com/webform/7636e208-dda4-4218-8026-e1bc155873fc/draft/8651c266-68d4-43a8-b7ca-7bd8398843d6,No
+1565,"Coast Technology, LLC",,www.coasttechnology.com,https://coasttechnology.com/; https://coasttechnology.com/privacy-policy/,Yes
+1566,"Above Data, Inc.",Above Data,abovedata.io,https://www.abovedata.io/opt-out/; https://www.abovedata.io/privacy-policy/,No
+1567,Think Data Group Inc,Think Data Group,www.thinkdatagroup.com,thinkdatagroup.com,No
+1569,Biscred,,biscred.com,https://www.biscred.com/do-not-sell-my-information; https://www.biscred.com/privacy-policy,No
+1570,"Tunnl, LLC",,tunnldata.com,tunnldata.com,No
+1571,"Deep Root Analytics, LLC",,deeprootanalytics.com,deeprootanalytics.com,No
+1572,FI Navigator Corporation,,https://www.fi-navigator.com,https://www.fi-navigator.com/remove/,No
+1573,Xcelerated Data LLC,,xcelerated.com,xcelerated.com,No
+1574,"Cuebiq Group, LLC",,www.cuebiq.com,https://cuebiq.com/privacy-request/,Yes
+1575,BV Insights LLC,,www.big-village.com,https://big-village.com/privacy-policy/,No
+1576,SMARTe Inc,SMARTe Inc,www.smarte.pro,www.smarte.pro,No
+1577,Fifty Technology Ltd,Fifty; Fifty.io,https://fifty.io,https://fifty.io/privacy-policy,No
+1578,"Enigma Technologies, Inc.",,enigma.com,https://enigma.com/company/privacy-policy,No
+1579,"Orgio, Inc.",The Org,theorg.com,https://theorg.com/do-not-sell,No
+1580,"Steppingblocks, Inc.",,https://www.steppingblocks.com,https://www.steppingblocks.com/privacy-ccpa,No
+1581,Sabio Inc,Sabio Inc,https://www.sabioctv.com,https://www.sabioctv.com/,No
+1582,"Mogean, Inc.",,mogean.com,mogean.com,Yes
+1583,"Traackr, Inc.",,https://www.traackr.com,https://www.traackr.com/legal/privacy-policy; https://www.traackr.com/legal/influencer-privacy-notice,No
+1584,"CDK Global, LLC",CDK,cdkglobal.com,cdkglobal.com,No
+1585,"LocateSmarter, LLC","LocateSmarter, LLC",https://locatesmarter.com,https://locatesmarter.com/; https://locatesmarter.com/request-to-know-or-delete-my-personal-information/; https://locatesmarter.com/request-to-opt-out-do-not-sell-my-personal-information/,No
+1586,Lead Me Media LLC,Lead Me Media LLC,leadmemedia.com,leadmemedia.com,Yes
+1587,Crisil Irvena US LLC,,www.greenwich.com,https://www.crisil.com/content/crisilcom/en/home/crisil-privacy-notice.html,No
+1588,"App Science, Inc",,https://www.appscience.ai,https://www.appscience.ai/,No
+1589,CITYDATA Inc.,CityData.AI,https://citydata.ai,https://www.citydata.ai/privacy,Yes
+1594,S&P Global Inc,S&P Global Inc,https://www.spglobal.com,https://www.spglobal.com/en,Yes
+1595,"H1 Insights, Inc.",,www.h1.co,www.h1.co,No
+1597,Plug Chargers LLC,Plug Industries,www.plug-industries.com,www.plug-industries.com,No
+1598,Claritas LLC,Claritas LLC,www.claritas.com,www.claritas.com,No
+1599,"ZipStorm, Inc.",SeekOut,www.seekout.com,https://www.seekout.com/privacy/choices,No
+1605,Kontext Data,Kontext Data,kontextdata.com,www.kontextdata.com,No
+1606,"eLocal USA, LLC",,elocal.com,www.elocal.com,No
+1607,Podible Inc,Podscribe,www.podscribe.com,https://podscribe.com/privacy,No
+1616,"Aniline, Inc.",SalesAssistIQ,www.aniline.ai; www.salesassistiq.ai,https://salesassistiq.ai/about,No
+1618,Opensend Inc,Opensend,opensend.com,opensend.com/privacy-polic,No
+1619,Skydeo Inc.,,skydeo.com,skydeo.com,No
+1622,Enlyft Inc.,Enlyft,https://enlyft.com,https://enlyft.com/tech/check-email; https://enlyft.com/privacy-policy,No
+1624,Alphonso Inc.,,https://alphonso.tv,https://alphonso.tv/privacy/consumer,No
+1625,New Mexico Data Insights,,newmexicodatainsights.com,newmexicodatainsights.com,No
+1627,PrivCo Holding Inc,PrivCo Media LLC,www.privco.com,https://www.privco.com/privacy-policy,No
+1629,"Urban Science Applications, Inc.",Urban Science; USAI,https://www.urbanscience.com,https://www.urbanscience.com/privacy/,No
+1631,MobileFuse LLC,MobileFuse,https://mobilefuse.com,https://mobilefuse.com,No
+1632,"Yieldmo, Inc.",,https://yieldmo.com,https://yieldmo.com,No
+1633,"GrowthCode, LLC",,www.growthcode.io,https://growthcode.io/do-not-sell-or-share-my-personal-information,No
+1643,Dataman Group Inc,Dataman Group Inc,www.datamangroup.com,https://www.datamangroup.com/privacy/; https://www.datamangroup.com/california-consumer-privacy-act-ccpa/,No
+1652,Ogury Ltd,,https://ogury.com,https://privacy.ogury.com/,No
+1653,"Draup, Inc.",,https://www.draup.com,https://www.draup.com,No
+1659,ZeroToOne.AI Inc.,,https://www.zerotoone.ai,https://www.zerotoone.ai/privacy-policy,Yes
+1660,R.L. Polk & Co.,Mobility Global; S&P Global,www.mobilityglobal.com; www.spglobal.com,www.mobiityglobal.com; https://www.spglobal.com/en,No
+1664,"RevenueBase, Inc",RevenueBase,revenuebase.ai,https://revenuebase.ai/privacy-policy,No
+1666,"Quorum Analytics, LLC",,www.quorum.us,https://www.quorum.us/privacy-policy/,No
+1683,Fog Data Science LLC,,https://www.fogdatascience.com,https://www.fogdatascience.com/opt-out; https://www.fogdatascience.com/privacy-policy,Yes
+1703,AppLovin Corporation,,www.applovin.com,https://legal.applovin.com/privacy/; https://legal.applovin.com/multistate-privacy-notice/,No
+1710,Onfocus SAS,Adagio,https://adagio.io,https://adagio.io,Yes
+1715,Voxtur Data Services,Benutech Inc,www.benutech.com,www.benutech.com,No
+1721,Networx Systems Inc.,Networx Systems Inc,www.networx.com,https://www.networx.com/privacy,No
+1728,Populi LLC,Definitive Healthcare,https://www.definitivehc.com,https://www.definitivehc.com,No
+1730,Monocl AB,Definitive Healthcare,account.monocl.com; https://www.definitivehc.com,account.monocl.com; https://www.definitivehc.com,No
+1733,"Sprout Social, Inc.",,www.sproutsocial.com,https://sproutsocial.com/legal/privacy-policy/,No
+1738,"Sojern, Inc",Sojern,https://www.sojern.com,https://www.sojern.com/privacy/privacy-policy; https://www.sojern.com/privacy/privacy-policy#opting-out,No
+1744,"WURL, LLC",WURL,https://www.wurl.com,https://www.wurl.com/; https://www.wurl.com/wurl-advertising-and-media-services-privacy-notice/,No
+1746,DealMachine Operations Inc.,DealMachine,dealmachine.com,https://privacyrequest.dealmachine.com/remove; https://dealmachine.com/privacy-policy; https://help.dealmachine.com/en/articles/15298055-data-privacy-requests,No
+1751,"Kind Skiptracing, Inc",,https://kindskiptracing.com,https://kindskiptracing.com,No
+1752,"Quorum Data, Inc",,www.quorum.inc; app.quorum.live,quorum.inc/privacy,Yes
+1753,"Cox Automotive, Inc.",,www.coxautoinc.com; www.autotrader.com; www.fordblueadvantage.com; www.kbb.com,https://www.coxautoinc.com/privacy-statement/; https://www.coxautoinc.com/consumerprivacyrights/,Yes
+1754,Ziff Davis LLC,Ziff Davis LLC,https://www.ziffdavis.com,https://www.ziffdavis.com,Yes
+1757,LEAD ENHANCE LLC,LEAD ENHANCE LLC,www.lead-enhance.com,https://bathroom-remodel-today.com/privacy/,No
+1758,"VIZIO Services, LLC",,vizio.com; https://www.inscape.tv,https://privacyportal-cdn.onetrust.com/dsarwebform/41aebd10-58ee-4c98-9dd5-aa66c9be664a/0099df9c-c0aa-4bf7-bd5f-7f4ff46768f6.html; https://cpa-ui.walmart.com/dc/privacy/en-US/affirmation?brandCode=WMT&languageCode=en-US&market=US,No
+1762,Captiv8 Inc.,,captiv8.io,https://captiv8.io/policy/; https://captiv8.io/policy/opt-out/,No
+1763,"Solar Connect, LLC",Blue Fire Leads; Home Upgrade Professionals; Home Upgrade Pros; Stratos Media; Verified Solar; Solar Partnr; Home Heroes,bluefireleads.com; homeupgradepros.us; americanroofers.org; homeupgradepros.net; homeupgradeprofessionals.us; xpertroofers.com; homeupgradepros.org; homeupgradepros.io; homeupgradeprofessionals.net; kwikac.com; homeupgradeprofessionals.com; kwiksiding.com; kwik-kitchen.com; upgradepros.services; betterhousenow.com; kwikroofs.com,https://www.bluefireleads.com/privacy-policy.php,No
+1766,"Social Catfish, LLC","Social Catfish, LLC",https://socialcatfish.com,https://socialcatfish.com,No
+1775,Start.io Inc.,Start.io,www.start.io,https://www.start.io/policy/privacy-policy-site/,No
+1776,"Obra, Inc.",Obra,www.obra.co,www.obra.co,No
+1780,AdSwapper Inc,TopTop Leads,https://www.toptopleads.com; https://www.toptopservices.com; https://www.roofremake.com; https://www.windowsrenew.com; https://www.betterbathquote.com; https://www.saveonautoplans.com,https://www.toptopleads.com/privacy-policy,No
+1782,Delivr.ai Inc.,Delivr.ai,https://delivr.ai,www.delivr.ai,No
+1827,Peanuts SaaS Studio SAS,Findymail,https://www.findymail.com,https://www.findymail.com/ccpa/,No
+1860,"Upwork, Inc.",,https://www.upwork.com,https://www.upwork.com/legal#privacy,Yes
+1861,"MobileMonkey, Inc",Customers.ai,customers.ai,https://customers.ai/privacy-policy; https://customers.ai/opt-out,No
+1864,Brightquery Inc,,www.brightquery.com,https://brightquery.com/pages/privacy,No
+1869,Lempire SAS,lemlist,www.lemlist.com,https://www.lemlist.com/legal/privacy-policy,No
+1872,MMS Inc,Medical Marketing Service Inc,https://www.mmslists.com,https://www.mmslists.com/privacy-policy,No
+1874,"LogicTree, Inc.","Data247,  EZCNAM",https://www.logictree.com; https://www.data247.com; https://www.ezcnam.com,https://www.data247.com/privacy,No
+1879,"Commercial Real Estate Exchange, Inc.",CREXI,www.crexi.com,https://www.crexi.com; https://www.crexi.com/auction-platform; https://www.crexi.com/intelligence; https://www.crexi.com/broker-plans,No
+1880,"SenioROI, LLC",,https://senioroi.com,https://senioroi.com/privacy-request/; https://senioroi.com/california-consumer-privacy-act-ccpa/,No
+1890,"Common Room, Inc.",,https://www.commonroom.io,https://www.commonroom.io/privacy-policy; https://app.commonroom.io/remove-my-info,No
+1894,"Feedzai, Inc.",,https://www.feedzai.com,https://www.feedzai.com/legal/privacy-policy,No
+1907,Haines & Co.,Haines,www.haines.com,www.haines.com,No
+1923,"Alpine Digital Group, Inc.",Alpine Digital Group,alpinedigitalgroup.com; selectmypolicy.com; selecymyquotes.com; remodel-guru.com; selectyourinsurance.com,https://alpinedigitalgroup.com/privacy-rights,No
+1930,B.I Science (2009) Ltd,B.I Science,https://biscience.com,https://biscience.com/privacy-policy,No
+1931,Urban Cyber Security Inc.,,https://www.urban-vpn.com,https://www.urban-vpn.com/about-us/privacy,No
+1935,"BMG Services, LLC",Bulldog Media Group,www.bulldogmediagroup.com,www.bulldogmediagroup.com; www.creditnewsalert.com,No
+1940,Tracerfy LLC,,https://www.tracerfy.com,https://www.tracerfy.com,No
