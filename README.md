@@ -144,6 +144,53 @@ We used this extension to audit **100% of Data Brokers registered in the 2026 Ca
 | **`/robots.txt` Present** | **115** | **92.0%** | `10` explicitly block AI bots · `6` active domains disallow DSAR/privacy paths |
 | **`/llms.txt` Present** | **46** | **36.8%** | Machine-readable LLM guidance / indexing files |
 
+### L1a: Verbatim Quotes — Explicitly Bans AI Agents / Live-User Automation / Auto-DSAR (`6` Domains)
+
+1. **Buxton Company, LLC** (`buxtonco.com` → `audiense.com`) — [Terms & Conditions](https://www.audiense.com/legal/audiense-discover-terms/) (§`General Terms & Conditions — USE RESTRICTIONS`):
+   > "(o) access, query, retrieve, monitor, copy, harvest, scrape, index, download, capture, extract, or otherwise collect any Product, Service, Documentation, Results, APIs, or other Audiense content through any automated means, including bots, spiders, crawlers, scraping tools, scripts, **browser automation, robotic process automation (RPA), headless browsers, artificial intelligence systems, autonomous agents, machine learning systems, large language models ("LLMs"), retrieval-augmented generation ("RAG") systems, model context protocol ("MCP") clients or servers**, or any similar automated technology, except through APIs or other interfaces expressly authorized in writing by Audiense; (p) use any Product, Service, Documentation, Results, APIs, or other Audiense Confidential Information to train, fine-tune, evaluate, validate, improve, augment, prompt, ground, or otherwise develop, operate, or support any artificial intelligence, machine learning model, foundation model, neural network, large language model, retrieval system, autonomous agent, or similar technology, or permit any third-party to do so, without Audiense's prior written consent;"
+
+2. **Rainbarrel USA LLC** (`knowertech.com` / `rbarrel.com`) — [Terms & Conditions](https://knowertech.com/terms-conditions/) (§`Schedule A Definitions`):
+   > "“Prohibited Activities” means actual or attempted cheating, individual identification, non-advertising use, collusion, fraud, illegal activity or any other activity deemed inappropriate by Know Company Inc. including: audience manipulation, such as thin slicing or otherwise combining audiences to avoid minimum audience sizes or other privacy controls; **using any automated device or software that downloads data for you or takes your place as a live user**; or exploiting errors in the software used in connection with the operation of knowcompany.com."
+
+3. **INFORMATION.COM, LLC** (`information.com`) — [Terms & Conditions](https://information.com/terms-conditions/) (§`PROHIBITED USES OF THE WEBSITE AND SERVICES` / §`PROHIBITED CONDUCT`):
+   > "You will not access, retrieve any data from, or **otherwise perform any other activities on or through Company's Website using any type of software or other automated process** (e.g., scripts, robots, scrapers, crawlers, or spiders)."
+   >
+   > "using any engine, software, tool, **agent**, or other device or mechanism (such as browsers, spiders, robots, avatars, **AI, or intelligent agents**) to harvest or collect information from the Website for any use, including any use on another website, app, or media;"
+
+4. **PublicRecordCom, LLC** (`publicrecord.com`) — [Terms & Conditions](https://publicrecord.com/terms-conditions/) (§`PROHIBITED USES OF THE WEBSITE AND SERVICES` / §`PROHIBITED CONDUCT`):
+   > Same verbatim clauses as **INFORMATION.COM, LLC** above (shared Terms & Conditions template prohibiting any automated website activities and explicitly naming *"AI, or intelligent agents"*).
+
+5. **USPeopleSearch.com, LLC** (`uspeoplesearch.com`) — [Terms & Conditions](https://uspeoplesearch.com/terms-conditions/) (§`PROHIBITED USES OF THE WEBSITE AND SERVICES` / §`PROHIBITED CONDUCT`):
+   > Same verbatim clauses as **INFORMATION.COM, LLC** above (shared Terms & Conditions template prohibiting any automated website activities and explicitly naming *"AI, or intelligent agents"*).
+
+6. **Labels & Lists, Inc** (`l2-data.com`) — [Opt-Out Form](https://l2-data.com/optout1-667457/) (§`Opt Out Form Disclaimers`):
+   > "**This web form is for use only by individuals.** Privacy companies wishing to supply bulk opt-out requests to L2 should contact us at: privacyrequests@l2political.com."
+
+### L1b: General Anti-Scraping / Automated Access ToS Prohibitions (`20` Domains)
+
+| # | Data Broker | Source | Verbatim Prohibited Clause Excerpt |
+| :---: | :--- | :--- | :--- |
+| 1 | **01Advertising Inc.** (`01advertising.com`) | [Terms](https://www.01advertising.com/legal/terms/) | *"you will not access the Services through automated or non-human means, whether through a bot, script or otherwise"*; *"Engaging in any automated use of the system..."* |
+| 2 | **Azira, LLC** (`azira.com`) | [Terms](https://www.azira.com/terms) | *"engage in web scraping or data scraping, including collection of information through any software that simulates human activity or any bot or web crawler;"* |
+| 3 | **Bachmanity, Inc.** (`aviato.co`) | [Terms](https://www.aviato.co/legal/terms) | *"Use any robot, spider, or other automatic device, process, or means to access the Website for any purpose, including monitoring or copying any of the material on the Website."* |
+| 4 | **BECAUSAL, INC.** (`becausal.com`) | [Terms](https://www.becausal.com/terms-and-conditions) | *"Harvest or scrape data from our platforms without explicit permission. Use automated methods (bots, crawlers) to access or disrupt the Services."* |
+| 5 | **Buyerlink Inc.** (`buyerlink.co`) | [Terms](https://www.buyerlink.com/terms) | *"You agree not to copy/collect content from any of the Sites via robots, spiders, scripts, scrapers, crawlers, or any automated or manual equivalent (e.g., by hand)."* |
+| 6 | **Cadent LLC** (`cadent.tv`) | [Terms](https://www.cadent.com/terms-of-use) | *"Monitor, copy, scan, review, index, mirror, ping or validate our Website or the Content without Cadent’s prior written permission, via robot, spider, other automatic software or device..."* |
+| 7 | **Catalina Marketing Corporation** (`catalina.com`) | [Legal](https://www.catalina.com/legal) | *"You may not use any “deep-link”, “page-scrape”, “robot”, “spider” or other automatic device, program, algorithm or methodology... to access, acquire, copy or monitor any portion of the Site..."* |
+| 8 | **CHECKPEOPLE, LLC** (`checkpeople.com`) | [Terms](https://checkpeople.com/company/terms-of-service) | *"You will not access, retrieve any data from, or otherwise perform any other activities on or through CheckPeople’s Websites or Mobile Apps using any type of software or other automated process..."* |
+| 9 | **Cybba Inc.** (`cybba.com`) | [Terms](https://cybba.com/terms-and-conditions/) | *"You may not use any data mining, robots, web-crawlers or similar data gathering or extraction tools with respect to the Site or Services."* |
+| 10 | **Disqus** (`disqus.com`) | [Terms](https://help.disqus.com/en/articles/1717102-terms-of-service) | *"accessing any content on the Service through any technology or means other than those provided or authorized by the Service; or (xiii) bypassing the measures we may use to prevent or restrict access..."* |
+| 11 | **InMarket Media, LLC** (`inmarket.com`) | [Terms](https://inmarket.com/terms-of-service/) | *"You agree that you will not: (a) use any robot, spider, rover, scraper, or any other data mining or information extraction technology or automatic or manual process to monitor, cache, frame, mask, extract data from, copy or distribute the Content"* |
+| 12 | **iSpot.tv, Inc.** (`ispot.tv`) | [Terms](https://www.ispot.tv/hub/agreements/terms/) | *"User may not use the iSpot Site to aid in developing, training, re-training, fine-tuning, testing, improving, or enhancing products or services that use or incorporate generative artificial intelligence."* |
+| 13 | **Lead Me Media LLC** (`leadmemedia.com`) | [Terms](https://policy.leadmemedia.com/PoliciesTermsConditions/termsconditions.html) | *"Use automated means, including spiders, robots, bots, scripts, crawlers, or the like, in connection with any activity on the Website."* |
+| 14 | **Onfocus SAS** (`adagio.io`) | [Master Terms](https://adagio.io/legal/master-terms) | *"Publisher shall not... (v) use any automated means to access the Adagio Platform other than through authorized integrations, APIs, Service Modules, or other automated access expressly permitted..."* |
+| 15 | **Revenue Roll Inc.** (`meettie.com`) | [Terms](https://meettie.com/terms) | *"crawl, scrape, or spider any page, data, or portion of the Platform or Services by manual or automated means;"* |
+| 16 | **Semcasting, Inc.** (`semcasting.com`) | [Terms PDF](https://privacychoice.com/termsofservice.pdf) | *"You agree not to (or to assist or permit any third party to) use or launch any automated system, including without limitation, \"robots,\" \"spiders,\" \"offline readers,\" etc."* |
+| 17 | **Sharethrough** (`sharethrough.com` → `equativ.com`) | [robots.txt](https://www.sharethrough.com/robots.txt) | *"User-agent: \* / Disallow: /"* *(acquired/rebranded to Equativ; legacy redirect domain disallows all crawlers; see [`AUDIT_NOTES.md`](./AUDIT_NOTES.md))* |
+| 18 | **Valassis Communications, Inc.** (`rrd.com`) | [Terms](https://www.rrd.com/terms-of-use) | *"Access to this Site is limited to viewing the linked web pages solely for legitimate business purposes to access the information provided by RR Donnelley at this Site."* |
+| 19 | **Veraset, LLC** (`veraset.com`) | [Terms](https://www.veraset.com/legal/terms-of-use) | *"you will not access the Services through automated or non-human means, whether through a bot, script or otherwise;"*; *"use, launch, develop, or distribute any automated system..."* |
+| 20 | **Vi Technologies, Inc.** (`vi.co`) | [Terms](https://vi.co/terms-of-use/) | *"(ii) use any automated tool (e.g., robots, spiders) to access or use our Site or to store, copy, modify, distribute, or resell any Site Content;"* |
+
 > See [`BROKER_TIERS.md`](./BROKER_TIERS.md) or [`BROKER_TIERS.pdf`](./BROKER_TIERS.pdf) for all **131** broker rows with full proof filenames, policy section headings, and SHA-256 hashes, and [`AUDIT_NOTES.md`](./AUDIT_NOTES.md) for documented acquisitions/rebrands (`Sharethrough -> Equativ`, `PlaceIQ / Precisely`) and unreachable subdomains.
 
 ---
